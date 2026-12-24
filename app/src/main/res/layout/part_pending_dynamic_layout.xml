@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/part_pending_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/part_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:layout_weight="1.3"
+        android:fontFamily="sans-serif-condensed"
+        android:gravity="left"
+        android:padding="2dp"
+        android:text="Part Name"
+        android:textColor="@android:color/black"
+        android:textSize="13sp"
+        android:textStyle="bold|normal" />
+
+    <Spinner
+        android:id="@+id/part_pending"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:layout_weight=".7"
+        android:fontFamily="sans-serif-condensed"
+        android:spinnerMode="dialog"
+        android:textColor="@android:color/black"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/part_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:layout_weight="1.3"
+        android:fontFamily="sans-serif-condensed"
+        android:gravity="left"
+        android:padding="2dp"
+        android:text="Part Name"
+        android:textColor="@android:color/black"
+        android:visibility="gone"
+        android:textSize="13sp"
+        android:textStyle="bold|normal" />
+
+</LinearLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:background="@drawable/sp_bg"
+        android:layout_marginBottom="@dimen/_3sdp"
+        android:hint="Search"
+        android:inputType="text"
+        android:visibility="gone"
+        android:focusable="true"
+        android:fitsSystemWindows="true"
+        android:focusableInTouchMode="true"
+        android:id="@+id/search_bar"
+        android:paddingLeft="@dimen/_5sdp"/>
+
+
+    <TextView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/lato_bold"
+        android:textSize="@dimen/_13sdp"
+        android:padding="@dimen/_2sdp"
+        android:gravity="left|center"
+        android:paddingLeft="5dp"
+        android:textColor="@color/appColor"
+        android:id="@+id/text"
+        />
+
+</LinearLayout>

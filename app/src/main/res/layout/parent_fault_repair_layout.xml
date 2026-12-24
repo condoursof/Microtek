@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/parentFaultLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/_7sdp"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/faultInnerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rect_box_gray"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:id="@+id/addRemoveFaultLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/addFaultButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_margin="5dp"
+                android:background="@drawable/ic_add_circle_outline_cyan_900_24dp"
+                android:padding="5dp" />
+
+            <TextView
+                android:id="@+id/layout_root11"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/partTitle"
+                android:gravity="center"
+                android:text="Repair Details"
+                android:textSize="16sp"
+                android:textStyle="bold|normal"
+                tools:ignore="HardcodedText" />
+
+            <ImageButton
+                android:id="@+id/removeFaultButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:background="@drawable/ic_remove_circle_outline_cyan_900_24dp"
+                android:padding="5dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/faultRepairListLabelLayout"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="1dp"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#dce4f9"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/partTitle"
+                android:gravity="center"
+                android:text="Problem Observed"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:maxHeight="40dp"
+                android:maxLines="3"
+                android:layout_margin="1dp"
+                android:layout_weight="0.8"
+                android:background="#dce4f9"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/partTitle"
+                android:gravity="center"
+                android:text="Solution Given"
+                android:textSize="13sp"
+                android:visibility="visible" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/child_layout_fault"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</LinearLayout>

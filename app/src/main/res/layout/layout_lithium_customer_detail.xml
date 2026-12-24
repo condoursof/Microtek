@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingVertical="@dimen/_3sdp">
+
+        <TextView
+            android:id="@+id/customer_city_title"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="center_vertical"
+            android:text="@string/customer_city"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/customer_city"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="start|center_vertical"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingVertical="@dimen/_3sdp">
+
+        <TextView
+            android:id="@+id/customer_state_title"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="center_vertical"
+            android:text="@string/state"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/customer_state"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="start|center_vertical"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,1385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="data"
+            type="com.csplmrepair.microtek.data.model.ChargingModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#f5f5f5"
+       >
+
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:id="@+id/toolbar"
+            layout="@layout/toolbar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/toolbar">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="5dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_marginBottom="@dimen/_2sdp"
+                android:orientation="vertical">
+
+
+
+                <LinearLayout
+                    android:id="@+id/battery_insp_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:visibility="visible">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/red_h"
+                        android:gravity="center"
+                        android:padding="10sp"
+                        android:text="Battery Inspection Details \n Reading Must Be Correct"
+                        android:textColor="@color/appRedColor"
+                        android:textSize="@dimen/_13sdp"
+                        android:visibility="gone"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/ltyTemp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Temperature"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                               />
+
+
+                        </LinearLayout>
+                        <TextView
+                            android:id="@+id/tvLTemp"
+                            android:textColor="@color/black200"
+                            android:textSize="@dimen/_11sdp"
+                            android:text="@{data.initial_btr.initial_temperature}"
+                            android:inputType="numberSigned"
+                            android:textColorHint="@color/hint_color"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:maxLength="5"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ocv_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="OCV"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small" />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_ocv"
+                            android:text="@{data.initial_btr.initial_ocv}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:inputType="numberDecimal"
+                            android:maxLength="5"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C1 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c1"
+                            android:text="@{data.initial_btr.initial_c1}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C2 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c2"
+                            android:text="@{data.initial_btr.initial_c2}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"
+                            />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C3 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c3"
+                            android:text="@{data.initial_btr.initial_c3}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C4 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c4"
+                            android:text="@{data.initial_btr.initial_c4}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C5 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c5"
+                            android:text="@{data.initial_btr.initial_c5}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C6 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c6"
+                            android:text="@{data.initial_btr.initial_c6}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C7 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_before_c7"
+                            android:text="@{data.initial_btr.initial_c7}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg1Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C1"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/edit_sg1_b"
+                            android:text="@{data.initial_btr.initial_sg_c1}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg2Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C2"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg2_b"
+                            android:text="@{data.initial_btr.initial_sg_c2}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg3Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C3"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg3_b"
+                            android:text="@{data.initial_btr.initial_sg_c3}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg4Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C4"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg4_b"
+                            android:text="@{data.initial_btr.initial_sg_c4}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg5Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C5"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg5_b"
+                            android:text="@{data.initial_btr.initial_sg_c5}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg6Lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C6"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg6_b"
+                            android:text="@{data.initial_btr.initial_sg_c6}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/battery_afterRe_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    >
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/red_h"
+                        android:gravity="center"
+                        android:padding="10sp"
+                        android:text="Readings After Recharging"
+                        android:textColor="@color/appRedColor"
+                        android:textSize="@dimen/_13sdp"
+                        android:visibility="gone"
+                        android:textStyle="bold"
+                         />
+
+                    <LinearLayout
+                        android:id="@+id/ltyTempAfter"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Temperature"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                />
+
+
+                        </LinearLayout>
+                        <TextView
+                            android:id="@+id/tvLTempAfter"
+                            android:textColor="@color/black200"
+                            android:textSize="@dimen/_11sdp"
+                            android:text='@{data.final_btr.final_temperature}'
+                            android:inputType="numberSigned"
+                            android:textColorHint="@color/hint_color"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:maxLength="5"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2"
+                        android:visibility="gone"
+                        >
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal"
+                            >
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Total Charging Hours"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_totalhours"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/toc_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="TOC"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_toc"
+                            android:text="@{data.final_btr.final_toc}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ocv1_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="OCV"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_ocv1"
+                            android:text="@{data.final_btr.final_ocv}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C1 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c1"
+                            android:text="@{data.final_btr.final_c1}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"
+                            />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C2 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c2"
+                            android:text="@{data.final_btr.final_c2}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C3 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c3"
+                            android:text="@{data.final_btr.final_c3}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C4 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c4"
+                            android:text="@{data.final_btr.final_c4}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C5 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c5"
+                            android:text="@{data.final_btr.final_c5}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C6 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c6"
+                            android:text="@{data.final_btr.final_c6}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="C7 Voltage"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_after_c7"
+                            android:text="@{data.final_btr.final_c7}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg1_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C1"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg1_a"
+                            android:text="@{data.final_btr.final_sg_c1}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/edit_sg2_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C2"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg2_a"
+                            android:text="@{data.final_btr.final_sg_c2}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg3_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C3"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg3_a"
+                            android:text="@{data.final_btr.final_sg_c3}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"
+                            />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg4_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C4"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg4_a"
+                            android:text="@{data.final_btr.final_sg_c4}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg5_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C5"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg5_a"
+                            android:text="@{data.final_btr.final_sg_c5}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_sg6_a_lty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="SG C6"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_sg6_a"
+                            android:text="@{data.final_btr.final_sg_c6}"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:minHeight="@dimen/_2sdp"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Back-up Load(in watts)"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_backup_watt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Back-up Time(in mintues)"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_backup_time"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:weightSum="2">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".7"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Load Used"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/text_size_small"
+                                 />
+
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/edit_load"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1.3"
+                            android:background="@drawable/edittext"
+                            android:inputType="number"
+                            android:maxLength="4"
+                            android:minHeight="@dimen/_2sdp"
+                            android:minLines="1" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_50sdp"
+                    />
+
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

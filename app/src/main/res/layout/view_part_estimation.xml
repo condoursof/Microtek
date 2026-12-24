@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+   >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_5sdp">
+
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent=".3"
+            />
+
+        <!-- Part Replacement: partRel -->
+
+        <TextView
+            android:id="@+id/part_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/part"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp"
+            android:fontFamily="@font/lato_bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guideline"
+            app:layout_constraintTop_toTopOf="@id/part"
+            app:layout_constraintBottom_toBottomOf="@id/part"/>
+
+        <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+            android:id="@+id/part"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spinner_bg"
+            android:padding="8dp"
+            android:fontFamily="sans-serif"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/guideline"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+        <!-- Part Group-->
+
+        <TextView
+            android:id="@+id/partGroupTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/part_group"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp"
+            android:fontFamily="@font/lato_bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guideline"
+            app:layout_constraintTop_toTopOf="@id/partGroupTv"
+            app:layout_constraintBottom_toBottomOf="@id/partGroupTv"/>
+
+
+        <TextView
+            android:id="@+id/partGroupTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@color/white"
+            android:padding="8dp"
+            android:text="NA"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            app:layout_constraintTop_toBottomOf="@id/part"
+            app:layout_constraintStart_toEndOf="@id/guideline"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+        <!-- Part Status-->
+
+        <TextView
+            android:id="@+id/partStatusTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/part_status"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp"
+            android:fontFamily="@font/lato_bold"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guideline"
+            app:layout_constraintTop_toTopOf="@id/partStatusSpinner"
+            app:layout_constraintBottom_toBottomOf="@id/partStatusSpinner"/>
+
+        <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+            android:id="@+id/partStatusSpinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@drawable/spinner_bg"
+            android:padding="8dp"
+            android:visibility="gone"
+            android:fontFamily="sans-serif"
+            app:layout_constraintTop_toBottomOf="@id/partGroupTv"
+            app:layout_constraintStart_toEndOf="@id/guideline"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Price: price -->
+
+        <TextView
+            android:id="@+id/price_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/price"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp"
+            android:fontFamily="@font/lato_bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guideline"
+            app:layout_constraintTop_toTopOf="@id/price"
+            app:layout_constraintBottom_toBottomOf="@id/price"/>
+
+        <TextView
+            android:id="@+id/price"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@color/white"
+            android:padding="8dp"
+            android:text="@string/_0_00"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            app:layout_constraintTop_toBottomOf="@id/partStatusSpinner"
+            app:layout_constraintStart_toEndOf="@id/guideline"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Quantity: qty -->
+
+        <TextView
+            android:id="@+id/qty_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/quantity"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp"
+            android:fontFamily="@font/lato_bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guideline"
+            app:layout_constraintTop_toTopOf="@id/qty"
+            app:layout_constraintBottom_toBottomOf="@id/qty"/>
+
+        <TextView
+            android:id="@+id/qty"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@color/white"
+            android:padding="8dp"
+            android:text="@string/_1"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            app:layout_constraintTop_toBottomOf="@id/price"
+            app:layout_constraintStart_toEndOf="@id/guideline"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+        <androidx.legacy.widget.Space
+            android:id="@+id/space3"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_10sdp"
+            app:layout_constraintTop_toBottomOf="@+id/qty"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

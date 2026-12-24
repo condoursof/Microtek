@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/product_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="2dp"
+        android:background="#E3F2FD"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:padding="5dp"
+        android:text="Product/Problem Detail"
+        android:textColor="#0D47A1"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_punch_in"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:background="@drawable/btn_bg_new"
+        android:fontFamily="sans-serif-medium"
+        android:text="Punch In"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Serial/Warranty Validate"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.7"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/srNo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="1"
+                android:background="@color/white"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:maxHeight="40dp"
+                android:maxLines="3"
+                android:padding="8dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/alert"
+                android:layout_width="70dp"
+                android:layout_height="35dp"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/white_circle"
+                android:fontFamily="@font/lato_bold"
+                android:padding="@dimen/_5sdp"
+                android:text="Edit"
+                android:textColor="@color/black"
+                android:textSize="11sp"
+                android:visibility="visible" />
+
+            <Button
+                android:id="@+id/otherImgEdit"
+                android:layout_width="70dp"
+                android:layout_height="35dp"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/cardview_bg2"
+                android:fontFamily="@font/lato_bold"
+                android:padding="@dimen/_5sdp"
+                android:text="Edit Img"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="11sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Serial/Warranty Image"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:padding="@dimen/_5sdp">
+
+            <ImageView
+                android:id="@+id/serialNumberClickIV"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:src="@drawable/ic_camera" />
+
+            <ImageView
+                android:id="@+id/imageView_serial_GL"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:onClick="gallary3"
+                android:src="@drawable/ic_gallery" />
+
+            <ImageView
+                android:id="@+id/serialNumberSRCIV"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:longClickable="true" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyProductInvoiceImages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:text="Product/Invoice Images"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:orientation="horizontal"
+                android:padding="@dimen/_3sdp">
+
+                <ImageView
+                    android:id="@+id/productImageView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="0.3"
+                    android:background="@drawable/buttom_img_view" />
+
+                <ImageView
+                    android:id="@+id/invoiceImageView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="0.3"
+                    android:background="@drawable/buttom_img_view" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Serial Approval Flag"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/text_approveby"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lyt_telephonice_resolved"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:fontFamily="@font/lato_bold"
+            android:text="Telephonic Resolved"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_telephonice_resolved"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_margin="@dimen/_2sdp"
+            android:layout_weight="0.7"
+            android:background="@drawable/cardview_bg2"
+            android:fontFamily="@font/lato_bold"
+            android:text="Resolve Telephonically"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ly_lithium_process"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="Lithium Process"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/lithiumSpinnner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:spinnerMode="dialog"
+            android:textColor="@color/black"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <include
+        android:id="@+id/lyLithiumDetails"
+        layout="@layout/lithium_process"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:id="@+id/ly_physical_cond"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="Physical Condition"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/physicalConditionSpinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:fontFamily="sans-serif"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/physicalConditionTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <include
+        android:id="@+id/phycondition_lithium"
+        layout="@layout/layout_phycondition_lithium"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="@string/point_of_service"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/complaint_attent_Spinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:fontFamily="sans-serif"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/complaintAttentTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:spinnerMode="dialog"
+            android:text="NA"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!--contact-->
+    <LinearLayout
+        android:id="@+id/ltyComplaintAttendDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/lytPartnerName"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/contact_name"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+
+            <EditText
+                android:id="@+id/partnerNameEd"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:digits=" abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:hint="@string/enter_contact_person_name"
+                android:maxLength="50"
+                android:minHeight="30dp"
+                android:paddingLeft="2dp"
+                android:paddingTop="2dp"
+                android:textColor="@color/textpart"
+                android:textColorHint="@color/hint_color"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytPartnerMobile"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/contact_person_mobile"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+
+            <EditText
+                android:id="@+id/partnerMobileEd"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:hint="Enter mobile"
+                android:inputType="number"
+                android:maxLength="10"
+                android:maxLines="3"
+                android:minHeight="30dp"
+                android:paddingLeft="2dp"
+                android:paddingTop="2dp"
+                android:text="0000000000"
+                android:textColor="@color/textpart"
+                android:textColorHint="@color/hint_color"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytPartnerLoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/contact_person_location"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/partnerLocationSpinner"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ly_sold_unsold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="Sold/UnSold"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/soldUnsoldSpinnner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:entries="@array/sold"
+            android:spinnerMode="dialog"
+            android:textColor="@color/black"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+
+
+    <TextView
+        android:id="@+id/serialvalidateMsgTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:fontFamily="@font/lato_bold"
+        android:gravity="left"
+        android:text="@string/not_allowed_to_change_the_serial_no"
+        android:textAllCaps="true"
+        android:textColor="@color/highlight"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="Serial No Validate"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/sr_validate_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lytApprovalDataTime"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="Approval Date Time"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/sr_approval_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rejection_lay"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Rejection Reason"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/text_reason_rej"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:maxHeight="40dp"
+                android:maxLines="3"
+                android:padding="8dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Rejection Date Time"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/text_datatime_rej"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="DOP"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/dopTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/dopApproveTxtView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:text="Approve"
+            android:textColor="@color/textpart"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Product"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/product"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Model"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/model"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Product Id" />
+
+        <TextView
+            android:id="@+id/product_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="#212121"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Warranty Validate Upto"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/war_st"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:background="@color/white"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:maxLines="3"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txt_warranty_end_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:fontFamily="sans-serif"
+                android:gravity="left|center_vertical"
+                android:textColor="@color/textpart"
+                android:textSize="10sp"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/refreshWarrantyStatusForDop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:fontFamily="sans-serif"
+                android:gravity="right"
+                android:text="Refresh"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="gone"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="AMC Status"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/amcStatusTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/warranty_void_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Warranty Void"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/warranty_void_Spinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/warranty_void_reason_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="Warranty Void Reason"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/warranty_void_reason_Spinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/warrantyVoidReasonTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:text="@string/problem_detail"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/PrDetl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="visible"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_weight="0.3"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:text="@string/electricity_failure_in_day_hrs"
+            android:textColor="@color/partTitle"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/electricFailureInHrsSpinner"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:fontFamily="sans-serif"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <include
+        android:id="@+id/ltyVisualInsp"
+        layout="@layout/lithium_visual_inspection"
+        android:visibility="gone"/>
+
+    <include
+        android:id="@+id/ltyChargerMet"
+        layout="@layout/layout_lithium_charger_met"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:id="@+id/productbuttonLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_pre_product"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg_new"
+            android:fontFamily="sans-serif-medium"
+            android:text="Previous"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btn_next_product"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_bg_new"
+            android:fontFamily="sans-serif-medium"
+            android:text="Save"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+</LinearLayout>

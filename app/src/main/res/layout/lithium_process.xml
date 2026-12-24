@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/motorMakeLty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Motor Make"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"/>
+
+            <EditText
+                android:id="@+id/motorMakeTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Motor Capacity"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <!--<EditText
+                android:id="@+id/motorCapaTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>-->
+
+            <Spinner
+                android:id="@+id/motorCapaTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight=".7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/controllerMakeLty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Controller Make"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/controllerMakeTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Controller Capacity"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+          <!--  <EditText
+                android:id="@+id/contCapacityTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>-->
+
+            <Spinner
+                android:id="@+id/contCapacityTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight=".7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Charger Make"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/chargerMakeTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Charger Capacity"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+           <!-- <EditText
+                android:id="@+id/chargerCapaTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>-->
+
+
+            <Spinner
+                android:id="@+id/chargerCapaTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight=".7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="OEM Name"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/oemNameTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/oemCodeLty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="OEM Code"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/oemCodeTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Service Hub Name"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/serviceNameTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Service Hub Code"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/serviceCodeTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".3"
+                android:text="Service Hub City"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp"
+                android:layout_gravity="center"
+                android:layout_margin="1dp"
+                android:padding="2dp"
+                android:fontFamily="@font/lato_bold"/>
+
+            <EditText
+                android:id="@+id/serviceCityTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:hint="Enter Detail"
+                android:layout_weight=".7"
+                android:maxLines="3"
+                android:padding="10dp"
+                android:maxHeight="40dp"
+                android:textColor="@color/textpart"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

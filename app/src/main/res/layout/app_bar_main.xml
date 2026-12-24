@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:theme="@style/AppTheme.AppBarOverlay">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="#ffffff"
+                android:gravity="left"
+                android:theme="@style/MyTheme1"
+                app:contentInsetLeft="0dp"
+                app:contentInsetStart="0dp"
+                app:contentInsetStartWithNavigation="0dp"
+                app:popupTheme="@style/MyTheme1"
+                app:titleTextColor="@color/colorPrimary">
+
+                <ImageView
+                    android:id="@+id/toolbar_drawer"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="start"
+                    android:contentDescription="@string/app_name"
+                    android:paddingTop="10dp"
+                    android:paddingRight="10dp"
+                    android:paddingBottom="10dp"
+                    android:src="@drawable/menu_drawer_icon"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/toolbar_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/lato_bold"
+                        android:gravity="center_horizontal"
+                        android:maxLines="1"
+                        android:text="@string/app_name"
+                        android:visibility="gone"
+                        android:textAllCaps="false"
+                        android:textColor="@color/appColor"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/toolbar_version"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lato_bold"
+                        android:gravity="center_horizontal"
+                        android:textAllCaps="false"
+                        android:textColor="@color/appColor"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/image_app"
+                    android:layout_width="70dp"
+                    android:layout_height="60dp"
+                    android:contentDescription="@string/app_name"
+                    android:padding="@dimen/_2sdp"
+                    android:layout_gravity="end"
+                    android:src="@drawable/microtek_eng_app_logo"
+                    />
+
+                <ImageView
+                    android:id="@+id/stock_download"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="end"
+                    android:contentDescription="@string/app_name"
+                    android:padding="10sp"
+                    android:src="@drawable/ic_file_download_black_24dp"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/toolbar_home"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="end"
+                    android:contentDescription="@string/app_name"
+                    android:padding="10sp"
+                    android:src="@drawable/view_all"
+                    android:visibility="gone" />
+
+            </androidx.appcompat.widget.Toolbar>
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <LinearLayout
+            android:id="@+id/userInfoLay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="5dp"
+            android:background="@drawable/cardview_pro_bg"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="5dp"
+            android:visibility="gone"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="right"
+                android:layout_weight=".5"
+                android:gravity="right">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="right"
+                    android:foregroundGravity="right"
+                    android:src="@drawable/ic_profile_" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearLayout2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.5"
+                android:gravity="left"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/userName"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="2dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/lato_bold"
+                        android:gravity="center"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textSize="14dp" />
+
+                    <TextView
+                        android:id="@+id/engId"
+                        android:layout_width="100dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="2dp"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-condensed"
+                        android:gravity="left|center"
+                        android:textColor="@color/black"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/contactNo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:textColor="@color/black" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <com.gauravk.bubblenavigation.BubbleNavigationConstraintView
+            android:id="@+id/top_navigation_constraint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:background="@color/white"
+            android:elevation="4dp"
+            android:padding="12dp"
+            android:visibility="gone"
+            app:bnc_mode="spread">
+
+            <com.gauravk.bubblenavigation.BubbleToggleView
+                android:id="@+id/bottom_home"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                app:bt_active="true"
+                app:bt_colorActive="@color/approve_color"
+                app:bt_colorInactive="@color/approve_color"
+                app:bt_icon="@drawable/ic_consult"
+                app:bt_iconHeight="30sp"
+                app:bt_iconWidth="30sp"
+                app:bt_padding="12dp"
+                app:bt_shape="@drawable/rounded_rect"
+                app:bt_shapeColor="#eff8ef"
+                app:bt_title="Services"
+                app:bt_titlePadding="8dp" />
+
+            <com.gauravk.bubblenavigation.BubbleToggleView
+                android:id="@+id/bottom_new_feed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                app:bt_active="true"
+                app:bt_colorActive="@color/approval_pending_color"
+                app:bt_colorInactive="@color/approval_pending_color"
+                app:bt_icon="@drawable/ic_shelf"
+                app:bt_iconHeight="30sp"
+                app:bt_iconWidth="30sp"
+                app:bt_padding="12dp"
+                app:bt_shape="@drawable/rounded_rect"
+                app:bt_shapeColor="#fef1e5"
+                app:bt_title="Stock"
+                app:bt_titlePadding="8dp" />
+
+            <com.gauravk.bubblenavigation.BubbleToggleView
+                android:id="@+id/bottom_hot_pic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                app:bt_active="true"
+                app:bt_colorActive="@color/appColor"
+                app:bt_colorInactive="@color/appColor"
+                app:bt_icon="@drawable/ic_rate"
+                app:bt_iconHeight="30sp"
+                app:bt_iconWidth="30sp"
+                app:bt_padding="12dp"
+                app:bt_shape="@drawable/rounded_rect"
+                app:bt_shapeColor="#dce4f9"
+                app:bt_title="Performance"
+                app:bt_titlePadding="8dp" />
+
+            <com.gauravk.bubblenavigation.BubbleToggleView
+                android:id="@+id/bottom_website"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                app:bt_active="true"
+                app:bt_colorActive="@color/colorApp"
+                app:bt_colorInactive="@color/colorApp"
+                app:bt_icon="@drawable/ic_noticeboard"
+                app:bt_iconHeight="30sp"
+                app:bt_iconWidth="30sp"
+                app:bt_padding="12dp"
+                app:bt_shape="@drawable/rounded_rect"
+                app:bt_shapeColor="#e5f8fd"
+                app:bt_title="Notice Board"
+                app:bt_titlePadding="8dp" />
+
+            <com.gauravk.bubblenavigation.BubbleToggleView
+                android:id="@+id/bottom_profile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                app:bt_active="true"
+                app:bt_colorActive="@color/reject_color"
+                app:bt_colorInactive="@color/reject_color"
+                app:bt_icon="@drawable/ic_fingerprint"
+                app:bt_iconHeight="30sp"
+                app:bt_iconWidth="30sp"
+                app:bt_padding="12dp"
+                app:bt_shape="@drawable/rounded_rect"
+                app:bt_shapeColor="#f9e1e1"
+                app:bt_title="Attendance"
+                app:bt_titlePadding="8dp">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/user_image"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_close_black_24dp"
+                    android:visibility="gone" />
+            </com.gauravk.bubblenavigation.BubbleToggleView>
+        </com.gauravk.bubblenavigation.BubbleNavigationConstraintView>
+
+        <include layout="@layout/content_main" />
+
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_bottom_nav_modern"
+        android:elevation="12dp"
+        app:itemIconSize="24dp"
+        app:itemHorizontalTranslationEnabled="false"
+        app:itemRippleColor="@android:color/transparent"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/bg_bottom_nav"
+        app:itemTextColor="@color/bg_bottom_nav"
+        app:menu="@menu/bottom_nav_menu"
+        android:visibility="gone"/>
+
+    <!-- Custom Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="67dp"
+        android:orientation="horizontal"
+        android:layout_gravity="bottom"
+        android:elevation="10dp"
+        android:padding="5dp"
+        android:layout_margin="@dimen/_7ssp"
+        android:background="@drawable/bg_bottom_nav_modern"
+        android:weightSum="5"
+        >
+
+        <LinearLayout
+            android:id="@+id/navService"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/bottom_service"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                />
+
+            <TextView
+                android:id="@+id/txtService"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Service"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navStock"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/bottom_stock"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                />
+
+            <TextView
+                android:id="@+id/txtStock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stock"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPerformance"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/bottom_perform"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                />
+
+            <TextView
+                android:id="@+id/txtPerformance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Performance"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navNotice"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/bottom_notice"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                />
+
+            <TextView
+                android:id="@+id/txtNotice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notice"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navAttendance"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/bottom_attan"
+                android:layout_width="32dp"
+                android:layout_height="32dp" />
+
+            <TextView
+                android:id="@+id/txtAttendance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Attendance"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

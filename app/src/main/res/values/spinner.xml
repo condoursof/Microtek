@@ -1,0 +1,11 @@
+<resources>
+ 
+    <style name="headline">
+    
+        <item name="android:typeface">monospace</item>
+        <item name="android:textColor">#ff0000ff</item>
+            <item name="android:textStyle">bold</item>
+            <item name="android:textSize">20sp</item>
+   </style>
+    
+</resources>

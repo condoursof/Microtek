@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/xc"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="1dp"
+    android:background="@color/white"
+    android:orientation="horizontal">
+
+    <EditText
+        android:id="@+id/part_txt"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:completionThreshold="1"
+        android:dropDownWidth="match_parent"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:textSize="12sp"
+        android:fontFamily="@font/lato_bold"
+        android:hint="Choose Part"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/part_code"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:completionThreshold="1"
+        android:dropDownWidth="match_parent"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Choose Part"
+        android:textColor="#000000"
+        android:visibility="gone"/>
+
+    <EditText
+        android:id="@+id/part_id"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:completionThreshold="1"
+        android:dropDownWidth="match_parent"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Choose Part"
+        android:textColor="#000000"
+        android:visibility="gone"/>
+
+    <EditText
+        android:id="@+id/part_qty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_weight=".5"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Qty"
+        android:textSize="12sp"
+        android:fontFamily="@font/lato_bold"
+        android:inputType="number"
+        android:maxLines="1"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/part_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_weight="1"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Price"
+        android:textSize="12sp"
+        android:fontFamily="@font/lato_bold"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/part_serial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_weight="1"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Serial"
+        android:textColor="#000000"
+        android:visibility="gone" />
+
+    <EditText
+        android:id="@+id/part_old_serial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_weight="1"
+        android:enabled="false"
+        android:focusable="false"
+        android:gravity="center|bottom"
+        android:hint="Old Serial"
+        android:textColor="#000000"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/remove_row_img"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="center"
+        android:background="@drawable/grey_blue_circle"
+        android:src="@drawable/ic_clear_white_36dp" />
+
+</LinearLayout>

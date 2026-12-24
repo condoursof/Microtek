@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/main"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <include layout="@layout/toolbar"/>
+
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_weight="1"
+            android:layout_margin="10dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:background="@drawable/cardview_bg"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:drawableLeft="@drawable/ic_baseline_today_24"
+                android:gravity="center"
+                android:padding="5dp"
+                android:layout_height="match_parent"
+                android:hint="From Date"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="16dp"
+                android:id="@+id/tv_date"/>
+            <TextView
+                android:layout_weight=".2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"/>
+
+            <TextView
+                android:drawableLeft="@drawable/ic_baseline_today_24"
+                android:padding="5dp"
+                android:gravity="center"
+                android:background="@drawable/cardview_bg"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:hint="To Date"
+                android:textSize="16dp"
+                android:id="@+id/tv_Todate"/>
+
+        </LinearLayout>
+
+    <TextView
+        android:layout_weight=".8"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="start|center"
+        android:paddingLeft="10dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:text="Leave Type"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:fontFamily="@font/lato_bold" />
+
+    <Spinner
+        android:layout_margin="10dp"
+        android:layout_weight="1"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:background="@drawable/cardview_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/spn_leave_type"
+        android:fontFamily="@font/lato_bold"
+        android:entries="@array/leave_type"/>
+
+
+    <View
+        android:layout_weight=".5"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"/>
+        <TextView
+            android:layout_weight=".8"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:gravity="start|center"
+            android:paddingLeft="10dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:text="Sub-Leave Type"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/lato_bold" />
+
+            <Spinner
+
+                android:background="@drawable/cardview_bg"
+                android:layout_margin="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:layout_weight="1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:id="@+id/spn_sub_leave_type"
+                android:fontFamily="@font/lato_bold"
+                android:entries="@array/sub_leave_type"/>
+
+
+        <LinearLayout
+        android:layout_margin="5dp"
+        android:layout_weight="2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:id="@+id/lay_txt"
+        android:visibility="gone">
+    <TextView
+        android:layout_weight=".8"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="start|center"
+        android:paddingLeft="10dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:text="Sub-Leave Type"
+        android:fontFamily="@font/lato_bold"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:textStyle="bold|normal" />
+    <Spinner
+        android:layout_weight="1"
+        android:layout_margin="5dp"
+        android:background="@drawable/cardview_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:entries="@array/sub_leave_type"/>
+    </LinearLayout>
+    <View
+        android:layout_weight=".5"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"/>
+
+    <TextView
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="10dp"
+        android:text="Reason For Leave"
+        android:textColor="@color/black"
+        android:fontFamily="@font/lato_bold"
+        android:textSize="16sp"
+        android:textStyle="bold|normal" />
+
+        <EditText
+            android:paddingLeft="5dp"
+            android:layout_weight="3"
+            android:background="@drawable/cardview_bg"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:textSize="16sp"
+            android:gravity="start"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/lato_bold"
+            android:layout_height="0dp"
+            android:paddingTop="10dp"
+            android:hint="Specify the Reason"
+            android:id="@+id/et_reason"/>
+
+    <Button
+        android:layout_weight="1"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_gravity="center"
+        android:background="@drawable/cardview_bg"
+        android:text="Save"
+        android:id="@+id/btn_save"
+        android:textColor="@color/black"/>
+
+<TextView
+    android:layout_weight="1"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"/>
+
+</LinearLayout>
+</LinearLayout>

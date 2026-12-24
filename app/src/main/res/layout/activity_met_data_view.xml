@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="data"
+            type="com.csplmrepair.microtek.data.model.MetDataModels" />
+    </data>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/_10sdp"
+    tools:context=".ui.service.shared.batteryinspection.met.TestMethodMet">
+
+    <TextView
+        android:id="@+id/break_line1"
+        android:layout_width="match_parent"
+        android:layout_height=".5dp"
+        android:background="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header_lty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/gransboro"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/break_line1"
+        >
+
+        <TextView
+            android:id="@+id/title_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start"
+            android:text='@{data.cycle}'
+            android:fontFamily="@font/lato_bold"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="@dimen/_10sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="AH in/Out:"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text='@{data.ah}'
+                android:fontFamily="@font/lato_bold"
+                android:textSize="12sp"
+                android:padding="@dimen/_5sdp"
+                android:gravity="center_vertical|end"
+                android:textColor="@color/light_green"
+                />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/break_line"
+        android:layout_width="match_parent"
+        android:layout_height=".5dp"
+        android:background="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/header_lty"/>
+
+
+    <!--title column-->
+    <LinearLayout
+        android:id="@+id/details_lty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/break_line">
+
+        <LinearLayout
+            android:id="@+id/cycleNoLty"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Cycle No:"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/cycleNoTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.cycleNo}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/startDateTimeLty"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="@string/start_datetime"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/startDateTimeTV"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.startDateTime}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="End(date/time)"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.endDateTime}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Total Time in Hrs :Min"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.totalTime}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Start Voltage"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.startVoltage}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Highest Voltage"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.highVoltage}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Lowest Voltage"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.lowVoltage}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Average Current"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.averageCurrent}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Temperature (°C)"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.temp}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Start SOC% \n (% when Device is connected(@ No Load, No charge)"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:gravity="center_vertical"
+                android:text='@{data.startSoc}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="End SOC% \n (% when Device is connected(@ No Load, No charge)"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:gravity="center_vertical"
+                android:background="@color/white"
+                android:text='@{data.endSoc}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ly_compailant_no">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:padding="2dp"
+                android:textStyle="bold"
+                android:text="Update (date/time)"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:background="@color/white"
+                android:text='@{data.updateDate}'
+                android:padding="2dp"
+                android:textColor="@color/black200"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height=".5dp"
+        android:background="@color/grey_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/details_lty"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

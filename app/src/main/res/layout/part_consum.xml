@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/_250sdp"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="20dp"
+    android:visibility="gone"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="20dp"
+    android:background="@android:color/transparent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="@dimen/_250sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical"
+        android:gravity="center">
+        <TextView
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:textSize="@dimen/_15sdp"
+            android:id="@+id/layout_root1"
+            android:fontFamily="@font/lato_bold"
+            android:textAlignment="center"
+            android:text="Part Consume Detail"
+            tools:ignore="HardcodedText"/>
+        <LinearLayout
+            android:id="@+id/layout_root2"
+            android:layout_width="fill_parent"
+            android:layout_height="30dp"
+            android:layout_below="@+id/layout_root1"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="1dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.4"
+                android:background="#dce4f9"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="center"
+                android:text="Part Name"
+                android:textColor="@color/black"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/JOB"
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.4"
+                android:background="#dce4f9"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="center"
+                android:text="Part Code"
+                android:textColor="@color/black"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.2"
+                android:background="#dce4f9"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="center"
+                android:text="Qty"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                tools:ignore="HardcodedText" />
+
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/scroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/layout_root8"
+            android:layout_below="@+id/layout_root2"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/mLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/layout_root3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/layout_root2"
+                    android:layout_margin="1dp"
+                    android:orientation="horizontal">
+
+                    <AutoCompleteTextView
+                        android:id="@+id/part1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:dropDownWidth="match_parent"
+                        android:textColor="@color/grey_text"
+                        android:textColorHint="@color/grey_text"
+                        android:layout_gravity="bottom"
+                        android:fontFamily="@font/lato_bold"
+                        android:gravity="center|bottom"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/serail1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="1dp"
+                        android:layout_weight="0.4"
+                        android:layout_gravity="bottom"
+                        android:enabled="false"
+                        android:fontFamily="@font/lato_bold"
+                        android:textColor="@color/grey_text"
+                        android:gravity="center|bottom"
+                        android:textColorHint="@color/grey_text"
+                        android:hint="Part Code"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/part_id_txt"
+                        android:visibility="gone"
+                        android:layout_weight="1"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/part_price_txt"
+                        android:visibility="gone"
+                        android:layout_weight="1"/>
+
+                    <EditText
+                        android:id="@+id/qty1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="1dp"
+                        android:layout_weight="0.2"
+                        android:layout_gravity="bottom"
+                        android:digits="1234567890"
+                        android:fontFamily="@font/lato_bold"
+                        android:textColor="@color/grey_text"
+                        android:textColorHint="@color/grey_text"
+                        android:gravity="center|bottom"
+                        android:hint="Qty"
+                        android:inputType="number"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/cancelpart"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:insetBottom="0dp"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:insetTop="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:backgroundTint="#fff"
+                android:layout_marginTop="15dp"
+                android:textColor="@color/black"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="20dp"
+                android:text="Cancel"/>
+            <Button
+                android:id="@+id/savepart"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:insetBottom="0dp"
+                android:insetTop="0dp"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/lato_bold"
+                android:backgroundTint="#fff"
+                android:textColor="@color/black"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="20dp"
+                android:text="Save"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

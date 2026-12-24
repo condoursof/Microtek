@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/msg"
+        android:layout_margin="10dp"
+        android:background="@color/appColor"
+        android:textColor="@color/white"
+        android:layout_width="match_parent"
+        android:fontFamily="@font/lato_bold"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="Complete action using"
+        android:visibility="visible"
+        />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="10dp"
+        android:layout_gravity="center_horizontal">
+        <Button
+            android:id="@+id/Gallery"
+            android:padding="2dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cardview_bg"
+            android:text="Gallery"
+            android:textAllCaps="false"
+            android:textColor="@color/black"/>
+        <Button
+            android:padding="2dp"
+            android:id="@+id/Camera"
+            android:layout_marginLeft="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cardview_bg"
+            android:text="Camera"
+            android:textAllCaps="false"
+            android:textColor="@color/black"/>
+
+    </LinearLayout>
+    <Button
+        android:padding="2dp"
+        android:id="@+id/cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:text="cancel"
+        android:layout_marginTop="10dp"
+        android:textAllCaps="false"
+        android:textColor="@color/appColor"/>
+</LinearLayout>

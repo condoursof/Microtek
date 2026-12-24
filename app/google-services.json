@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "886895934781",
+    "project_id": "okaya-care-1507880547303",
+    "storage_bucket": "okaya-care-1507880547303.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886895934781:android:c0b3d717b505c1cbebd954",
+        "android_client_info": {
+          "package_name": "com.csplmrepair.microtek"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "886895934781-qj1lden528nlcusg7ouedofkqd5ejund.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcVFOPPLcATGwRjNHQ81RvzG-K9vq3_kM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "886895934781-qj1lden528nlcusg7ouedofkqd5ejund.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

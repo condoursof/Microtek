@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.csplmrepair.microtek",
+  "variantName": "microtekPaymentgatewayrelease",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 415,
+      "versionName": "15.4",
+      "outputFile": "app-microtek-paymentgatewayrelease.apk"
+    }
+  ],
+  "elementType": "File",
+  "baselineProfiles": [
+    {
+      "minApi": 28,
+      "maxApi": 30,
+      "baselineProfiles": [
+        "baselineProfiles/1/app-microtek-paymentgatewayrelease.dm"
+      ]
+    },
+    {
+      "minApi": 31,
+      "maxApi": 2147483647,
+      "baselineProfiles": [
+        "baselineProfiles/0/app-microtek-paymentgatewayrelease.dm"
+      ]
+    }
+  ],
+  "minSdkVersionForDexing": 24
+}

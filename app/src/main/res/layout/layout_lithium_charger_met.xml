@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/headingVisualInspection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="#E3F2FD"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:padding="5dp"
+        android:text="Charger Installed"
+        android:textColor="#0D47A1"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/ltyMETESSInstalled"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyProblemObserver">
+
+        <TextView
+            android:text="Test Method"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:padding="2dp"
+            android:layout_gravity="center"/>
+
+        <Spinner
+            android:id="@+id/spinnerMETESSInstalled"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp"  />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyTemp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyChargerRemove">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:padding="2dp"
+            android:layout_gravity="center"
+            android:text="Temperature"
+            />
+
+        <EditText
+            android:id="@+id/tvLTemp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:paddingLeft="2dp"
+            android:paddingTop="2dp"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textColorHint="@color/hint_color"
+            android:textSize="13sp"
+            android:hint="Enter number between -30 and 60"
+            android:inputType="numberSigned"
+            android:minHeight="40dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyChargerInstalled"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyProblemObserver">
+
+        <TextView
+            android:id="@+id/tvChargerInstalled"
+            android:text="Charger Installed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center" />
+
+        <Spinner
+            android:id="@+id/spinnerChargerInstalled"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyChargerInstalledHilight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyChargerInstalled">
+
+        <TextView
+            android:text="Installed Charger After 24 hour"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/highlight"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyChargerRemove"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyChargerInstalledHilight">
+
+        <TextView
+            android:id="@+id/tvChargerRemoved"
+            android:text="Charger Removed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center" />
+
+        <Spinner
+            android:id="@+id/spinnerChargerRemoved"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyLoadInWtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyChargerRemove">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:text="Load In Wtt"
+            />
+
+        <TextView
+            android:id="@+id/tvLoadInWtt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:maxHeight="40dp"
+            android:maxLines="3"
+            android:background="@color/white"
+            android:gravity="center_vertical"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ly_backin_hrs"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyLoadInWtt">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:text="Backup (in Hrs)"
+            />
+
+        <EditText
+            android:id="@+id/backupInHrsEd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxHeight="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:gravity="left"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:hint="Enter Backup(In Hrs)"
+            android:textColorHint="@color/hint_color"
+            android:textSize="13sp"
+            android:inputType="number"
+            android:minHeight="25dp"
+            android:digits="0123456789"
+            android:maxLength="2"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ly_backin_min"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ly_backin_hrs">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:text="Backup (in Minutes)"
+            />
+
+        <EditText
+            android:id="@+id/backupInMinEd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxHeight="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:gravity="left"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:hint="Enter Backup(In Min)"
+            android:textColorHint="@color/hint_color"
+            android:textSize="13sp"
+            android:inputType="number"
+            android:minHeight="25dp"
+            android:digits="0123456789"
+            android:maxLength="2"
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnBeforeCharging"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:fontFamily="@font/lato_bold"
+        android:text="@string/before_charging"
+        android:textColor="@color/black"
+        android:background="@drawable/button_selector"
+        android:visibility="gone"/>
+    <Button
+        android:id="@+id/btnAfterCharging"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="2dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:fontFamily="@font/lato_bold"
+        android:text="@string/after_charging"
+        android:textColor="@color/black"
+        android:background="@drawable/button_selector"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/metDataBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:fontFamily="@font/lato_bold"
+        android:visibility="gone"
+        android:text="Met Data"
+        android:textColor="@color/black"
+        android:background="@drawable/button_selector"
+        />
+
+    <!--<LinearLayout
+        android:id="@+id/lyInputVoltage"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ly_backin_hrs">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:text="Input Voltage (Cell to BMS)"
+            />
+
+        <EditText
+            android:id="@+id/inputVoltage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxHeight="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:gravity="left"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textColorHint="@color/hint_color"
+            android:textSize="13sp"
+            android:inputType="number"
+            android:minHeight="25dp"
+            android:digits="0123456789"
+            android:maxLength="2"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lyOutputVoltage"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ly_backin_hrs">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:text="Output Voltage (BMS to Output Terminal)"
+            />
+
+        <EditText
+            android:id="@+id/outputVoltage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@color/white"
+            android:gravity="left"
+            android:padding="8dp"
+            android:textColor="@color/textpart"
+            android:textColorHint="@color/hint_color"
+            android:textSize="13sp"
+            android:inputType="number"
+            android:minHeight="25dp"
+            android:digits="0123456789"
+            android:maxLength="6"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyCellWelding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyProblemObserver">
+
+        <TextView
+            android:text="Cell Welding"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:padding="2dp"
+            android:layout_gravity="center"/>
+
+        <Spinner
+            android:id="@+id/spinnerCellWelding"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp"  />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyTempSensor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyProblemObserver">
+
+        <TextView
+            android:text="Temprature Sensor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:padding="2dp"
+            android:layout_gravity="center"/>
+
+        <Spinner
+            android:id="@+id/spinnerTempSensor"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp"  />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyVoltageSensor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ltyProblemObserver">
+
+        <TextView
+            android:text="Cell Voltage Sensor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:textColor="@color/partTitle"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="13sp"
+            android:padding="2dp"
+            android:layout_gravity="center"/>
+
+        <Spinner
+            android:id="@+id/spinnerVoltageSensor"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="1dp"
+            android:layout_weight="0.7"
+            android:background="@drawable/spinner_bg"
+            android:gravity="center_vertical"
+            android:spinnerMode="dialog"
+            android:textColor="@color/textpart"
+            android:fontFamily="sans-serif"
+            android:textSize="13sp"  />
+
+    </LinearLayout>-->
+
+
+</LinearLayout>

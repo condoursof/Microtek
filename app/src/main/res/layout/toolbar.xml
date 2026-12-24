@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="13dp"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/toolbar_back"
+        android:layout_width="30dp"
+        android:layout_height="50dp"
+        android:layout_gravity="start"
+        android:layout_marginRight="10dp"
+        android:fontFamily="@font/lato_bold"
+        android:paddingTop="10dp"
+        android:paddingRight="10dp"
+        android:paddingBottom="10dp"
+        android:src="@drawable/backarrow"
+        android:visibility="visible" />
+
+    <TextView
+        android:id="@+id/toolbar_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/lato_bold"
+        android:text="Profile"
+        android:textAllCaps="false"
+        android:textColor="@color/appColor"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/toolbar_search"
+        android:layout_width="30dp"
+        android:layout_height="50dp"
+        android:layout_gravity="end"
+        android:paddingTop="10dp"
+        android:paddingBottom="15dp"
+        android:src="@drawable/search"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/training_request"
+        android:layout_width="50dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end"
+        android:paddingTop="10dp"
+        android:paddingBottom="15dp"
+        android:src="@drawable/ic_add"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/list"
+        android:layout_width="50dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end"
+        android:paddingTop="10dp"
+        android:paddingBottom="15dp"
+        android:src="@drawable/search"
+        android:visibility="gone" />
+
+
+</androidx.appcompat.widget.Toolbar>

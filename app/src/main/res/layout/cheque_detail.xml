@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/_250sdp"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="20dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="20dp"
+    android:background="@android:color/transparent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="@dimen/_250sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical"
+        android:gravity="center">
+        <TextView
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:textSize="@dimen/_15sdp"
+            android:id="@+id/layout_root1"
+            android:fontFamily="@font/lato_bold"
+            android:textAlignment="center"
+            android:text="Cheque Detail"
+            tools:ignore="HardcodedText"/>
+        <LinearLayout
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:id="@+id/layout_root2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/layout_root1"
+            android:layout_margin="1dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Cheque No."
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/chNo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:hint=""
+                android:phoneNumber="true"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/layout_root2_1"
+            android:layout_below="@+id/layout_root2"
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:id="@+id/layout_root3"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="1dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Cheque Date"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/chdt"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:hint="Please Tap"
+                android:onClick="dt"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/layout_root3_1"
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:layout_below="@+id/layout_root3"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:id="@+id/layout_root4"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/layout_root3_1"
+            android:layout_marginBottom="1dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Bank Name"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/bnkname"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/layout_root4_1"
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_below="@+id/layout_root4"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:id="@+id/layout_root5"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/layout_root4_1"
+            android:layout_marginBottom="1dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Payee Name"
+                android:textSize="18sp" />
+
+            <EditText
+                android:id="@+id/payeenme"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.5"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/layout_root5_1"
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:layout_below="@+id/layout_root5"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/layout_root6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_below="@+id/layout_root5_1"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal" >
+
+            <Button
+                android:id="@+id/cancelpart"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="7dp"
+                android:layout_weight="0.4"
+                android:fontFamily="@font/lato_bold"
+                android:backgroundTint="#fff"
+                android:onClick="cancelc"
+                android:text="Cancel" />
+
+            <Button
+                android:id="@+id/savepart"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="7dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="0.4"
+                android:fontFamily="@font/lato_bold"
+                android:backgroundTint="#fff"
+                android:onClick="savec"
+                android:text="Save" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

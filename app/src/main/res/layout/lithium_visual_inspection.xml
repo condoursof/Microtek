@@ -1,0 +1,360 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ltyheadingVisualInspection"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/headingVisualInspection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="#E3F2FD"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:padding="5dp"
+        android:text="Visual Inspection"
+        android:textColor="#0D47A1"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/ltyVisualLeadSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/lytWaterlevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Water Level"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerWaterlevel"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytTopLidPending"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/top_lid"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerTopLidPending"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/container"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerContainer"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytPendingTerminal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="@string/pending_terminals"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerPendingTerminal"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ltyVisualESSSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/lytInternalCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Internal Condition"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerInternalCondition"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytCellCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Cell Condition"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerCellCondition"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytConditionBMS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Condition of BMS"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerConditionBMS"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytSOCStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="SOC status( in %)"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/spinnerSOCStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@color/white"
+                android:digits="0123456789"
+                android:gravity="left"
+                android:hint="Enter Detail"
+                android:inputType="number"
+                android:maxHeight="40dp"
+                android:maxLength="3"
+                android:padding="8dp"
+                android:textColor="@color/textpart"
+                android:textColorHint="@color/hint_color"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ltyLedIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="LED Indication"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerLedIndicator"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lytWarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.3"
+                android:fontFamily="@font/lato_bold"
+                android:padding="2dp"
+                android:text="Warning"
+                android:textColor="@color/partTitle"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spinnerWarning"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="1dp"
+                android:layout_weight="0.7"
+                android:background="@drawable/spinner_bg"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:spinnerMode="dialog"
+                android:textColor="@color/textpart"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

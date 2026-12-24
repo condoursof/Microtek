@@ -1,0 +1,1139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_7sdp"
+    android:layout_marginVertical="@dimen/_5sdp"
+    android:elevation="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="13dp"
+        >
+
+        <LinearLayout
+            android:id="@+id/ll_autocompleate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <EditText
+                android:id="@+id/partcodename"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight=".8"
+                android:background="@drawable/boader_red"
+                android:hint="Serial no enter"
+                android:inputType="text"
+                android:maxLines="1"
+                android:padding="10dp"
+                android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                android:textColorHint="@color/grey_text"
+                android:textSize="@dimen/_10sdp"
+                android:visibility="visible" />
+
+
+            <ImageView
+                android:id="@+id/submitt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".1"
+                android:gravity="center"
+                android:padding="@dimen/_5sdp"
+                android:src="@drawable/ic_next_arrow"
+                android:textColor="@color/white"
+                android:visibility="visible"
+                app:tint="@color/black" />
+
+        </LinearLayout>
+
+        <Space
+            android:id="@+id/space"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_7sdp"
+            android:visibility="gone"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height=".1dp"
+            android:background="@color/black" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:layout_weight="1.5"
+                android:background="#dce4f9"
+                android:gravity="center"
+                android:padding="2dp"
+                android:text="Part Name"
+                android:textColor="@color/appColor"
+                android:textSize="12sp"
+                />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:layout_weight="1.5"
+                android:background="#dce4f9"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp"
+                android:text="Part Code"
+                android:textColor="@color/appColor"
+                android:textSize="12sp"
+                 />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:layout_weight=".7"
+                android:background="#dce4f9"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp"
+                android:text="Total Qty"
+                android:textColor="@color/appColor"
+                android:textSize="12sp"
+                 />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:layout_weight=".7"
+                android:background="#dce4f9"
+                android:gravity="center"
+                android:text="Scan Qty"
+                android:textColor="@color/appColor"
+                android:textSize="12sp"
+                android:visibility="visible" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".6"
+                android:background="#dce4f9"
+                android:gravity="center"
+                android:text="Scan"
+                android:textColor="@color/appColor"
+                android:textSize="12sp"
+                android:visibility="visible" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height=".1dp"
+            android:background="@color/black" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:id="@+id/part_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="1dp"
+                android:layout_weight="1.5"
+                android:gravity="center"
+                android:minHeight="30dp"
+                android:padding="2dp"
+                android:text="Part Name"
+                />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:id="@+id/part_code"
+                android:layout_width="@dimen/_4sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="1dp"
+                android:layout_weight="1.5"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp"
+                android:text="Part Code"
+                 />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:id="@+id/total_qty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="1dp"
+                android:layout_weight=".7"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp"
+                android:text="0"
+                 />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <TextView
+                android:id="@+id/scanQty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="1dp"
+                android:layout_weight=".7"
+                android:gravity="center"
+                android:text="0"
+
+                android:visibility="visible" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/img_qrcode"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight=".6"
+                android:minHeight="25dp"
+                android:visibility="visible"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/barcode1"
+                app:lottie_speed="1" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/black" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height=".1dp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:background="@color/black" />
+
+        <LinearLayout
+            android:id="@+id/image_layout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_marginLeft="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginRight="@dimen/_5sdp"
+            android:layout_marginBottom="0dp"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@+id/view_jobno">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:gravity="left"
+                android:text="Image:"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/image_camera1"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/ic_camera" />
+
+                <ImageView
+                    android:id="@+id/imageView1"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/ic_gallery" />
+
+                <ImageView
+                    android:id="@+id/image_show1"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:longClickable="true" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/list_serial_no"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@color/appColor"
+                android:orientation="horizontal"
+                android:weightSum="5">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_gravity="center"
+                    android:layout_margin=".5dp"
+                    android:layout_weight=".5"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:padding="2dp"
+                    android:text="S.No."
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="normal|bold" />
+
+                <TextView
+                    android:layout_width=".5dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/text_color" />
+
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_gravity="center"
+                    android:layout_margin=".5dp"
+                    android:layout_weight="1.3"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:padding="2dp"
+                    android:text="Part Code"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="normal|bold" />
+
+                <TextView
+                    android:layout_width=".5dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/text_color" />
+
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_gravity="center"
+                    android:layout_margin=".5dp"
+                    android:layout_weight="1.3"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:padding="2dp"
+                    android:text="Serial No"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="normal|bold" />
+
+                <TextView
+                    android:layout_width=".5dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/text_color" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_gravity="center"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:padding="2dp"
+                    android:text="Image"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="normal|bold" />
+
+                <TextView
+                    android:layout_width=".5dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/text_color" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_gravity="center"
+                    android:layout_weight=".9"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:padding="2dp"
+                    android:text="Remove"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_9sdp"
+                    android:textStyle="normal|bold" />
+
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scaned_partList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <EditText
+                android:id="@+id/remark"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/boader_red"
+                android:hint="@string/enter_remark"
+                android:inputType="textCapSentences"
+                android:paddingStart="@dimen/_5sdp"
+                android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                android:textColorHint="@color/grey_text"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+
+
+
+    <!--
+    <?xml version="1.0" encoding="utf-8"?>
+    <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/semiTransparentWhite">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:padding="7dp"
+            app:cardCornerRadius="10sp"
+            app:cardElevation="5dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/ll_autocompleate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_5sdp"
+                        android:background="@drawable/cardview_bg"
+                        android:orientation="horizontal"
+                        android:visibility="visible"
+                        android:weightSum="3">
+
+                        <EditText
+                            android:id="@+id/partcodename"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:layout_margin="5dp"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:fontFamily="@font/lato_bold"
+                            android:hint="Serial no enter"
+                            android:inputType="text"
+                            android:maxLines="1"
+                            android:visibility="gone"
+                            android:padding="10dp"
+                            android:textColor="@color/appColor"
+                            android:textColorHint="#757575"
+                            android:textSize="@dimen/_10sdp"
+                            android:textStyle="normal|bold" />
+
+
+                        <TextView
+                            android:id="@+id/img_click"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_margin="@dimen/_2sdp"
+                            android:layout_weight="2"
+                            android:background="@drawable/button_color_bg"
+                            android:gravity="center"
+                            android:padding="@dimen/_5sdp"
+                            android:text="Submitt"
+                            android:textColor="@color/white"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:weightSum="5">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="1dp"
+                                android:layout_weight="2"
+                                android:background="@color/appColor"
+                                android:gravity="center"
+                                android:padding="2dp"
+                                android:text="Part Name"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="1dp"
+                                android:layout_weight="2"
+                                android:background="@color/appColor"
+                                android:gravity="center"
+                                android:maxLines="3"
+                                android:padding="2dp"
+                                android:text="Part Code"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="1dp"
+                                android:layout_weight="1"
+                                android:background="@color/appColor"
+                                android:gravity="center"
+                                android:maxLines="3"
+                                android:padding="2dp"
+                                android:text="Total Qty"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:visibility="gone"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="1dp"
+                                android:layout_weight=".7"
+                                android:background="@color/appColor"
+                                android:gravity="center"
+                                android:text="Scan Qty"
+                                android:textColor="@color/white"
+                                android:visibility="gone" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:visibility="gone"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight=".6"
+                                android:background="@color/appColor"
+                                android:gravity="center"
+                                android:text="Scan"
+                                android:textColor="@color/white"
+                                android:visibility="gone" />
+
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:weightSum="5">
+
+                        <TextView
+                            android:id="@+id/part_name"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="1dp"
+                            android:layout_weight="2"
+                            android:gravity="center"
+                            android:maxLines="3"
+                            android:padding="2dp"
+                            android:text="Part Name"
+                            android:textColor="@color/black" />
+
+                        <TextView
+                            android:layout_width=".5dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/text_color" />
+
+                        <TextView
+                            android:id="@+id/part_code"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="1dp"
+                            android:layout_weight="2"
+                            android:gravity="center"
+                            android:maxLines="3"
+                            android:padding="2dp"
+                            android:text="Part Code"
+                            android:textColor="@color/black" />
+
+                        <TextView
+                            android:layout_width=".5dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/text_color" />
+
+                        <TextView
+                            android:id="@+id/total_qty"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="1dp"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:maxLines="3"
+                            android:padding="2dp"
+                            android:text="Total Qty"
+                            android:textColor="@color/black" />
+
+                        <TextView
+                            android:layout_width=".5dp"
+                            android:visibility="gone"
+                            android:layout_height="match_parent"
+                            android:background="@color/text_color" />
+
+                        <TextView
+                            android:id="@+id/scanQty"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="1dp"
+                            android:layout_weight=".7"
+                            android:gravity="center"
+                            android:text="0"
+
+                            android:textColor="@color/black"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:layout_width=".5dp"
+                            android:layout_height="match_parent"
+                            android:visibility="gone"
+                            android:background="@color/text_color" />
+
+                        <com.airbnb.lottie.LottieAnimationView
+                            android:id="@+id/img_qrcode"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_weight=".5"
+                            app:lottie_autoPlay="true"
+                            app:lottie_loop="true"
+                            android:visibility="gone"
+                            app:lottie_rawRes="@raw/barcode1"
+                            app:lottie_speed="1" />
+
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height=".5dp"
+                        android:layout_gravity="bottom"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:background="@color/list_background" />
+
+
+                    &lt;!&ndash; <LinearLayout
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:orientation="horizontal">
+
+                         <com.google.android.material.textfield.TextInputLayout
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginHorizontal="10sp"
+                             android:layout_marginVertical="2sp"
+                             android:layout_weight="1">
+
+                             <EditText
+                                 android:id="@+id/part_name"
+                                 style="@style/modifiedEditText"
+                                 android:layout_width="match_parent"
+                                 android:layout_height="wrap_content"
+                                 android:enabled="false"
+                                 android:hint="Part Name"
+                                 android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                 android:textSize="18sp" />
+                         </com.google.android.material.textfield.TextInputLayout>
+
+                         <com.google.android.material.textfield.TextInputLayout
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginHorizontal="10sp"
+                             android:layout_marginVertical="2sp"
+                             android:layout_weight="1">
+
+                             <EditText
+                                 android:id="@+id/part_code"
+                                 style="@style/modifiedEditText"
+                                 android:layout_width="match_parent"
+                                 android:layout_height="wrap_content"
+                                 android:enabled="false"
+                                 android:hint="Part Code"
+                                 android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                 android:textSize="18sp" />
+                         </com.google.android.material.textfield.TextInputLayout>
+                     </LinearLayout>
+
+                     <LinearLayout
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:orientation="horizontal">
+
+                         <com.google.android.material.textfield.TextInputLayout
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginHorizontal="10sp"
+                             android:layout_marginVertical="2sp"
+                             android:layout_weight="1">
+
+                             <EditText
+                                 android:id="@+id/total_qty"
+                                 style="@style/modifiedEditText"
+                                 android:layout_width="match_parent"
+                                 android:layout_height="wrap_content"
+                                 android:enabled="false"
+                                 android:hint="Total Qty"
+                                 android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                 android:textSize="18sp" />
+                         </com.google.android.material.textfield.TextInputLayout>
+
+                         &lt;!&ndash;<com.google.android.material.textfield.TextInputLayout
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginHorizontal="@dimen/margin_10"
+                             android:layout_marginVertical="@dimen/margin_2"
+                             android:layout_weight="1">
+
+                             <EditText
+                                 android:id="@+id/receive_qty"
+                                 style="@style/modifiedEditText"
+                                 android:layout_width="match_parent"
+                                 android:layout_height="wrap_content"
+                                 android:hint="Received Qty"
+                                 android:inputType="number"
+                                 android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                 android:textSize="18sp" />
+                         </com.google.android.material.textfield.TextInputLayout>&ndash;&gt;
+                     </LinearLayout>&ndash;&gt;
+
+                    <LinearLayout
+                        android:id="@+id/image_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_marginLeft="@dimen/_5sdp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_5sdp"
+                        android:layout_marginBottom="0dp"
+                        android:orientation="horizontal"
+                        android:visibility="gone"
+                        app:layout_constraintTop_toBottomOf="@+id/view_jobno">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="1dp"
+                            android:gravity="left"
+                            android:text="Image:"
+                            android:textSize="14sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/image_camera1"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="10dp"
+                                android:layout_weight="1"
+                                android:src="@drawable/ic_camera" />
+
+                            <ImageView
+                                android:id="@+id/imageView1"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="10dp"
+                                android:layout_weight="1"
+                                android:src="@drawable/ic_gallery" />
+
+                            <ImageView
+                                android:id="@+id/image_show1"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="10dp"
+                                android:layout_weight="1"
+                                android:longClickable="true" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginHorizontal="10sp"
+                            android:layout_marginVertical="2sp"
+                            android:layout_weight="1"
+                            android:background="@drawable/cardview_bg"
+                            android:elevation="10dp"
+                            android:minHeight="@dimen/_40sdp">
+
+                            <EditText
+                                android:id="@+id/remark"
+                                style="@style/modifiedEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@null"
+                                android:enabled="true"
+                                android:hint="Remark"
+                                android:inputType="textCapSentences"
+                                android:padding="5dp"
+                                android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                android:textSize="18sp" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+
+                    &lt;!&ndash; <LinearLayout
+                         android:id="@+id/ll_autocompleate"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:layout_marginTop="@dimen/_10sdp"
+                         android:background="@drawable/cardview_bg"
+                         android:orientation="horizontal"
+                         android:visibility="gone"
+                         android:weightSum="3">
+
+                         <EditText
+                             android:id="@+id/partcodename"
+                             android:layout_width="match_parent"
+                             android:layout_height="48dp"
+                             android:layout_weight="1"
+                             android:background="@null"
+                             android:fontFamily="@font/lato_bold"
+                             android:hint="QR Code Serial No Scan"
+                             android:inputType="textCapCharacters"
+                             android:maxLines="1"
+                             android:padding="10dp"
+                             android:textColor="@color/appColor"
+                             android:textColorHint="#757575"
+                             android:textSize="@dimen/_10sdp"
+                             android:textStyle="normal|bold" />
+
+                         <com.airbnb.lottie.LottieAnimationView
+                             android:id="@+id/img_qrcode"
+                             android:layout_width="match_parent"
+                             android:layout_height="@dimen/_35sdp"
+                             android:layout_gravity="center"
+                             android:layout_margin="@dimen/_2sdp"
+                             android:layout_weight="2"
+                             android:padding="@dimen/_5sdp"
+                             app:lottie_autoPlay="true"
+                             app:lottie_loop="true"
+                             app:lottie_rawRes="@raw/barcode1"
+                             app:lottie_speed="1" />
+
+                         &lt;!&ndash;
+                                   <ImageView
+                                       android:id="@+id/img_qrcode"
+                                       android:layout_weight="2"
+                                       android:src="@drawable/barcode"
+                                       android:padding="@dimen/_5sdp"
+                                       android:onClick="img_qrcode"
+                                       android:layout_margin="@dimen/_2sdp"
+                                       android:layout_width="match_parent"
+                                       android:layout_height="@dimen/_35sdp"/>
+                   &ndash;&gt;
+
+                     </LinearLayout>&ndash;&gt;
+
+
+                    &lt;!&ndash;<LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/margin_10"
+                            android:layout_marginVertical="@dimen/margin_2"
+                            android:layout_weight="1">
+
+                            <EditText
+                                android:id="@+id/short_qty"
+                                style="@style/modifiedEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:enabled="false"
+                                android:hint="Short Qty"
+                                android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                android:textSize="18sp" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/margin_10"
+                            android:layout_marginVertical="@dimen/margin_2"
+                            android:layout_weight="1">
+
+                            <EditText
+                                android:id="@+id/excess_qty"
+                                style="@style/modifiedEditText"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:enabled="false"
+                                android:hint="Excess Qty"
+                                android:textColor="@color/common_google_signin_btn_text_light_pressed"
+                                android:textSize="18sp" />
+                        </com.google.android.material.textfield.TextInputLayout>
+                    </LinearLayout>&ndash;&gt;
+
+                    <LinearLayout
+                        android:id="@+id/list_serial_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:background="@color/appColor"
+                            android:orientation="horizontal"
+                            android:weightSum="5">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_35sdp"
+                                android:layout_gravity="center"
+                                android:layout_margin=".5dp"
+                                android:layout_weight=".5"
+                                android:fontFamily="@font/lato_bold"
+                                android:gravity="center"
+                                android:padding="2dp"
+                                android:text="S.No."
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_9sdp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_35sdp"
+                                android:layout_gravity="center"
+                                android:layout_margin=".5dp"
+                                android:layout_weight="1.3"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/lato_bold"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:padding="2dp"
+                                android:text="Part Code"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_9sdp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_35sdp"
+                                android:layout_gravity="center"
+                                android:layout_margin=".5dp"
+                                android:layout_weight="1.3"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/lato_bold"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:padding="2dp"
+                                android:text="Serial No"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_9sdp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_35sdp"
+                                android:layout_gravity="center"
+                                android:layout_weight="1"
+                                android:fontFamily="@font/lato_bold"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:padding="2dp"
+                                android:text="Image"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_9sdp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width=".5dp"
+                                android:layout_height="match_parent"
+                                android:background="@color/text_color" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_35sdp"
+                                android:layout_gravity="center"
+                                android:layout_weight=".9"
+                                android:fontFamily="@font/lato_bold"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:padding="2dp"
+                                android:text="Remove"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_9sdp"
+                                android:textStyle="normal|bold" />
+
+
+                        </LinearLayout>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/scaned_partList"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+    -->

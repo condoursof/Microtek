@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/cardview_bg"
+    android:paddingLeft="10dp"
+    android:paddingTop="10dp"
+    android:paddingRight="10dp"
+    android:paddingBottom="20dp">
+
+    <TextView
+        android:id="@+id/CstmrDetail"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:layout_marginBottom="1dp"
+        android:fontFamily="@font/lato_bold"
+        android:gravity="center"
+        android:text="Miscellaneous Expense Details"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Space
+        android:id="@+id/spccc"
+        android:layout_width="fill_parent"
+        android:layout_height="10dp"
+        android:layout_below="@+id/CstmrDetail" />
+
+    <LinearLayout
+        android:id="@+id/linear_new"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/spccc"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Expenses Date" />
+
+            <TextView
+                android:id="@+id/DateExpenses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Food " />
+
+            <TextView
+                android:id="@+id/FoodExpenses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:text="Courier " />
+
+            <TextView
+                android:id="@+id/CourierExpenses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Local Conveyance" />
+
+            <TextView
+                android:id="@+id/Localconveyance"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Mobile " />
+
+            <TextView
+                android:id="@+id/MobileExpenses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Other Expenses" />
+
+            <TextView
+                android:id="@+id/OtherExpenses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f5f5f5"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:fontFamily="@font/lato_bold"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Hotel " />
+
+            <TextView
+                android:id="@+id/hotel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
+
+
+

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center">
+
+            <TextView
+                android:id="@+id/snoTextView"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".5"
+                android:gravity="center"
+                android:padding="2dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/text_color"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/probObservTextView"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".7"
+                android:gravity="center"
+                android:padding="2dp" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/text_color" />
+
+            <TextView
+                android:id="@+id/solGivTextView"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".7"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/text_color" />
+
+            <TextView
+                android:id="@+id/partTextView"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".7"
+                android:gravity="center"
+                android:maxLines="3"
+                android:padding="2dp" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/text_color" />
+
+            <TextView
+                android:id="@+id/amount"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".5"
+                android:gravity="center"
+                android:visibility="visible" />
+
+            <TextView
+                android:layout_width=".5dp"
+                android:layout_height="match_parent"
+                android:background="@color/text_color" />
+
+            <TextView
+                android:id="@+id/qty"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".3"
+                android:gravity="center"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height=".3dp"
+            android:layout_gravity="bottom"
+            android:background="@color/list_background" />
+
+        <LinearLayout
+            android:id="@+id/pcb_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="PCB Repairable:"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/repairable"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/olds_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Old Serial No.:"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/oldsrno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/remak_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text="Remark:"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/remark"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height=".5dp"
+            android:layout_gravity="bottom"
+            android:layout_marginTop="2dp"
+            android:background="@color/list_background" />
+
+    </LinearLayout>
+
+
+</FrameLayout>

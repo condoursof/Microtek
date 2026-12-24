@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terms_text">Terms &amp; Conditions </string>
+    <string name="hyperlink">Learn more about Android app development at\n<a href="http://microtek.cancrm.in/technician_declaration_terms.html">LearnToDroid.com</a></string>
+    <!--<string name="app_name">Microtek Care</string>-->
+    <string name="app_name">Microtek </string>
+    <string name="action_refresh">Refresh</string>
+    <string name="drawer_open">Slider Menu Opened</string>
+    <string name="drawer_close">Slider Menu Closed</string>
+    <string name="dop_valide_beforePNA2">Serial/Dop validation is mandatory.\nTap on edit button to validate.</string>
+    <string name="dop_valide_beforePNA">Serial/Dop validation is mandatory before tagging the PNA. Tap on "Edit" button to validate the serial number.</string>
+
+    <!--  <string name="INVALIDE_DOP_CLOSE">Serial/DOP number validation is mandatory before closing the complaint.  Tap on "Edit" button to validate the serial number</string>-->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="no_internet_connection">No internet connection</string>
+    <string name="password"><u>forGet password?</u></string>
+    <string name="met_installed">Met Installed</string>
+    <string name="met_removed">Met Removed</string>
+    <string name="charger_installed">Charger Installed</string>
+    <string name="charger_removed">Charger Removed</string>
+    <string name="BOM_QTY_EXCEED">PNA is not allowed for this part because it exceeds the BOM quantity.</string>
+    <!--<string name="INVT_AVAILABLE">\n\nPNA creation is not allowed as the part is already available in your inventory.</string>-->
+    <string name="INVT_AVAILABLE">\n\nPNA creation is not allowed such BOM qty is not defined for this partcode against the respective model.</string>
+
+
+    <!-- Nav Drawer Menu Items -->
+    <string-array name="nav_drawer_items">
+        <item>Dashboard</item>
+        <item>Installation</item>
+        <item>Service Request</item>
+        <item>Performance</item>
+        <item>Profile</item>
+        <item>Attendance</item>
+        <item>Log out</item>
+        <item>App Feedback</item>
+    </string-array>
+
+    <string-array name="call_status">
+        <item>Pending</item>
+        <item>Completed</item>
+    </string-array>
+
+    <string-array name="pcb_changed_location">
+
+        <item>Select Option</item>
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <string-array name="revisit_status">
+
+        <item>Yes</item>
+        <item>No</item>
+
+    </string-array>
+
+    <string-array name="digital_payment">
+
+        <item>Select Option</item>
+        <item>BHIM UPI</item>
+        <item>PayTM</item>
+        <item>PayUMoney</item>
+        <item>Freecharge</item>
+        <item>MobiKwik</item>
+        <item>PhonePe</item>
+        <item>Google pay</item>
+        <item>State Bank Buddy</item>
+        <item>LIME</item>
+        <item>ICICI Pockets</item>
+        <item>Momoe</item>
+        <item>Citrus</item>
+        <item>Citi MasterPass</item>
+        <item>HDFC Chillr</item>
+
+
+    </string-array>
+
+    <string-array name="payment_receive">
+        <item>Select Option</item>
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <string-array name="retailer_sap">
+        <item>No</item>
+        <item>Yes</item>
+    </string-array>
+
+    <string name="updates">Information and Updates</string>
+    <string name="desc_list_item_icon">Item Icon</string>
+    <string name="exit"> Are you sure you want to exit.</string>
+    <string name="no">No</string>
+    <string name="yes">Yes</string>
+
+    <string-array name="leave_type">
+        <item>Select Leave Type…</item>
+        <item>Full Day</item>
+        <item>Half Day</item>
+
+    </string-array>
+
+    <string-array name="sub_leave_type">
+        <item>Select Sub-Leave Type…</item>
+        <item>First Half</item>
+        <item>Second Half</item>
+
+    </string-array><!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="pending_terminals">Terminals</string>
+    <string name="top_lid">Top Lid</string>
+    <string name="container">Container</string>
+    <string name="after_charging">After Charging</string>
+    <string name="before_charging">Before Charging</string>
+    <string name="amt_receive_u20b9">Amt. Receive: ₹</string>
+    <string name="tag_no">Tag No.</string>
+    <string name="partner_type_name">Partner Name</string>
+    <string name="manufactured_exp_date">Manufacturing Date</string>
+    <string name="primary_sale_date">Primary Sale Date</string>
+    <string name="secondary_sale_date">Secondary Sale Date</string>
+    <string name="tertiary_sale_date">Tertiary sale date</string>
+    <string name="calulation_source">Calulation Source</string>
+    <string name="non_recommended_reason">Non Recommended Reason</string>
+    <string name="product_used_in">Product Used In</string>
+    <string name="contact_name">Contact Person Name</string>
+    <string name="enter_contact_person_name">Enter Contact Person Name</string>
+    <string name="contact_person_mobile">Contact Person Mobile</string>
+    <string name="contact_person_location">Contact Person Location</string>
+    <string name="enter_invoice">Enter invoice</string>
+    <string name="invoice_no">Invoice No.</string>
+    <string name="complaint_attend_point">Service Request Attend Point</string>
+    <string name="point_of_service">Point Of Service</string>
+    <string name="rpl_comp">RPL Service Request</string>
+    <string name="cancel_pending_comp">Cancel Pending</string>
+    <string name="cancel_pending_install">Cancel Pending Installation</string>
+    <string name="rpl_approved">RPL Approved</string>
+    <string name="please_wait">Please wait</string>
+    <string name="invetor">ELECTRONICS</string>
+    <string name="lithium_er">LITHIUM ER </string>
+    <string name="jobTypeLithium">LITHIUM</string>
+    <string name="lithium_ess">LITHIUM ESS </string>
+    <string name="lithium">LITHIUM</string>
+    <string name="btr">BATTERY (BTR)</string>
+    <string name="cheque_image">Cheque Image:</string>
+    <string name="transaction_image">Transaction Image:</string>
+
+    <string name="ByCASH">BY CASH</string>
+    <string name="ByUPI">BY UPI</string>
+    <string name="ByNetBanking">BY NET BANKING</string>
+    <string name="ByCheque">BY CHEQUE</string>
+    <string name="ByCard">BY Card</string>
+
+    <string name="visitCharges">Visit Charge</string>
+
+    <string name="paymentMethodCard">CARD</string>
+
+    <string name="srProductImg">Product Image</string>
+    <string name="srInvoiceImg">Invoice Image</string>
+    <string name="srpcbImg">PCB Image</string>
+    <string name="dirName">Microtek Image</string>
+    <string name="enter_remark">Enter Remark</string>
+    <string name="phone">Phone</string>
+    <string name="telephonic_resolved">Telephonic Resolved</string>
+    <string name="address">Address</string>
+    <string name="residence_no">Residence No.</string>
+    <string name="name">Name</string>
+    <string name="customer_detail">Customer Detail</string>
+    <string name="complaint_no">Job No.</string>
+    <string name="please_enter_remark">Please Enter Remark</string>
+    <string name="enter_scm">Enter scm</string>
+    <string name="scm_code">SCM Code</string>
+    <string name="save">Save</string>
+    <string name="GetLocation">Get Location</string>
+    <string name="enter_address">Enter  New Address...</string>
+    <string name="enter">Enter New...</string>
+    <string name="update_address">Update Address</string>
+    <string name="update">Update</string>
+    <string name="permission_denied">Without those permission the app is unable to save your profile. App needs to save profile image in your external storage and also need to get profile image from camera or external storage.Are you sure you want to deny this permission?</string>
+    <string name="cycle">Cycle</string>
+    <string name="start_date_time">Start(date/time)</string>
+    <string name="end_date_time">End(date/time)</string>
+    <string name="total_time_hr_min">Total time Hr:min</string>
+    <string name="charger_voltage">Charger Voltage</string>
+    <string name="ah_in_out">AH In/Out</string>
+    <string name="update_date_time">Update date/time</string>
+    <string name="your_recycler_description">List of items</string>
+    <string name="met_data">MET Data</string>
+    <string name="dummyDateTime1">Charger</string>
+    <string name="dummyDateTime11">Discharger</string>
+    <string name="dummyDateTime2">0000 00 00 Hm mm ss</string>
+    <string name="dummyDateTime3">0000 00 00 Hm mm ss</string>
+    <string name="dummyDateTime4">0000 00 00 Hm mm ss</string>
+    <string name="dummyDate1">00.00</string>
+    <string name="dummyDate2">000</string>
+    <string name="dummyDate3">00</string>
+    <string name="sign_permission">I Authorize Company to use my Signature in AMC Contract</string>
+    <string name="start_datetime">Start(date/time):</string>
+
+    <string name="MET">MET</string>
+    <string name="MANUAL">MANUAL</string>
+    <string name="IOT">IOT</string>
+    <string name="enter_number_between_30_and_60">Enter Temp. between 0°C to 60°C</string>
+    <string name="view_after_cherging">REPORT VIEW AFTER TEST</string>
+    <string name="view_before_cherging">REPORT VIEW BEFORE TEST</string>
+    <string name="battery_inspection_details">Battery Inspection Details</string>
+    <string name="reading_must_be_correct">Reading Must Be Correct</string>
+    <string name="amc_end_date">End Date</string>
+    <string name="amc_start_date">Start Date</string>
+    <string name="FOUNDOK">FOUND OK</string>
+    <string name="OtherMake">OTHER MAKE</string>
+    <string name="end_day_msg">Are you sure you want to log out?</string>
+    <string name="end_day">END DAY</string>
+    <string name="customer_name">Name</string>
+    <string name="call_done">Call Done</string>
+    <string name="customer_gst">GST</string>
+    <string name="customer_city">City</string>
+    <string name="done">Call Done</string>
+    <string name="edit">Edit</string>
+    <string name="alternative_no">Alternative No.</string>
+    <string name="add">Add On</string>
+    <string name="map">Map</string>
+
+    <string name="customer_phone">Phone</string>
+    <string name="customer_residence_no">Residence No</string>
+    <string name="customer_address">Address</string>
+    <string name="na">NA</string>
+    <string name="product_detail">Product Detail</string>
+    <string name="serial_number">Serial Number</string>
+    <string name="product">Product</string>
+    <string name="model">Model</string>
+    <string name="dop_installation_date">DOP/Installation Date</string>
+    <string name="warranty_status">Warranty Status</string>
+    <string name="problem_reported">Problem Reported</string>
+    <string name="customer_remark">Customer Remark</string>
+    <string name="add_on">Add ON</string>
+    <string name="part_estimation">Repair Quotation DETAIL</string>
+    <string name="amc_estimation">AMC QUOTATION</string>
+    <string name="repair_details">Repair Details</string>
+    <string name="todo">TODO</string>
+    <string name="part">Part</string>
+    <string name="price">Price</string>
+    <string name="quantity">Quantity</string>
+    <string name="_0_00">0.00</string>
+    <string name="_1">1</string>
+    <string name="service_charge">Service Charge</string>
+    <string name="total">Total</string>
+    <string name="get_location">Get Location</string>
+    <string name="location">Location</string>
+    <string name="save_estimation_failed">SAVE ESTIMATION FAILED: TRY AGAIN</string>
+    <string name="save_estimation_success">Save Estimation Success</string>
+    <string name="wty_error">Repair Quotation is not allowed for IN wty. Service Request.</string>
+    <string name="payment_done_msg_qts">Payment is done, Repair Quotation is not allowed</string>
+    <string name="wty_empty">Warranty status is Empty or Null</string>
+    <string name="amc_closed">AMC Closed</string>
+    <string name="closed">AMC Closed</string>
+    <string name="replacement">AMC Closed</string>
+    <string name="pending_complaints">Pending Service Request</string>
+    <string name="approved_part_quotation">Approved Repair Quotation</string>
+    <string name="solution_given">Solution Given</string>
+    <string name="problem_observed">Problem Observed</string>
+    <string name="forget_password">Forget Password</string>
+    <string name="serial_validation">Serial Validation</string>
+    <string name="validate_serial_number">Validate Serial Number</string>
+    <string name="create_quot">Create QUOT</string>
+    <string name="model_name">Model Name:</string>
+    <string name="dop">Dop:</string>
+    <string name="amc_details">AMC Details</string>
+    <string name="amc_duration">AMC Duration:</string>
+    <string name="amc_amount">AMC Amount:</string>
+    <string name="enter_name">Enter Name...</string>
+    <string name="fetch_customer_details">If customer is already registered, Save their details. Otherwise.</string>
+    <string name="find">FIND</string>
+    <string name="register_customer">REGISTER CUSTOMER</string>
+    <string name="register">REGISTER</string>
+
+    <string name="no_customer_already_registered_with_this_number">This number is not eligible. Please register first.</string>
+    <string name="enter_mobile_number">Enter Mobile Number...</string>
+    <string name="enter_city">Enter City...</string>
+    <string name="city">City:</string>
+    <string name="pincode">Pincode:</string>
+    <string name="enter_pincode">Enter PinCode...</string>
+    <string name="enter_gst">Enter GST:</string>
+    <string name="state">State</string>
+    <string name="please_wait_city_and_state_is_fetching">Please wait City and State is Fetching..</string>
+    <string name="job_detail">Job Detail</string>
+    <string name="remark">Remark</string>
+    <string name="search_by_part_code">Search By Part code/Serial...</string>
+    <string name="return_inventory">Return Inventory</string>
+
+    <string name="microtek">microtek</string>
+    <string name="uatmicrotek">uatmicrotek</string>
+    <string name="betamicrotek">betamicrotek</string>
+    <string name="resend_link">Resend</string>
+    <string name="cancel_link">Cancel Link</string>
+    <string name="call_type">Call Type:</string>
+    <string name="old">Old:</string>
+    <string name="job_no">Job No.</string>
+
+
+    <string-array name="customr_faulty">
+        <item>Please Select</item>
+        <item>Same</item>
+        <item>Different</item>
+    </string-array>
+
+    <string-array name="YNList">
+        <item>Please Select</item>
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <string-array name="replacementList">
+        <item>Please Select</item>
+        <item>RPD</item>
+        <item>RPH</item>
+        <item>RPC</item>
+    </string-array>
+    <string-array name="brand">
+        <item>Select Brand</item>
+        <item>Okaya Brand</item>
+        <item>Other Brand</item>
+
+    </string-array>
+    <string-array name="rph">
+        <item>Please Select</item>
+        <item>Local Dealer Not Available</item>
+        <item>Customer Not Ready to go dealer end</item>
+        <item>Dealer Not ready to give replacement from his stock</item>
+        <item>Dealer not ready to deliver replacement at customer end</item>
+        <item>Dealer demanding money for issuing replacement</item>
+        <item>Stock not available at dealer end</item>
+        <item>Other</item>
+
+    </string-array>
+
+
+    <string name="customer">Customer</string>
+    <string name="dealer">Dealer</string>
+    <string name="distributor">Distributor</string>
+    <string name="service_center">Service Center</string>
+
+
+    <string-array name="complaint_attendpoint">
+        <item>Please Select</item>
+        <item>Customer</item>
+        <item>Dealer</item>
+        <item>Distributor</item>
+        <item>Service Center</item>
+    </string-array>
+
+    <string-array name="bill_to">
+        <item>Please Select</item>
+        <item>Customer</item>
+        <item>Partner</item>
+    </string-array>
+
+    <string-array name="gst">
+        <item>Please Select</item>
+        <item>YES</item>
+        <item>NO</item>
+    </string-array>
+
+    <string-array name="instal_attendpoint">
+        <item>Please Select</item>
+        <item>Customer</item>
+    </string-array>
+
+    <string-array name="complaint_attendpoint2">
+        <item>Customer</item>
+        <item>Dealer</item>
+        <item>Distributor</item>
+        <item>Service Center</item>
+    </string-array>
+
+    <string-array name="chargerInstalledArray">
+        <item>Please Select</item>
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+
+    <string-array name="discount_charged">
+        <item>Please Select</item>
+        <item>5%</item>
+        <item>7.5%</item>
+        <item>10%</item>
+        <item>More than 10%</item>
+    </string-array>
+
+    <string-array name="customerLink">
+        <item>Please Select</item>
+        <item>Share Quotation To Customer</item>
+        <item>Directly Apply Discount In Call</item>
+    </string-array>
+
+    <string-array name="payment_status">
+        <item>Done</item>
+        <item>Pending</item>
+    </string-array>
+
+    <string-array name="amc_duration">
+        <item>Please Select</item>
+        <item>3 Months</item>
+        <item>6 Months</item>
+        <item>12 Months</item>
+        <item>18 Months</item>
+        <item>24 Months</item>
+        <item>36 Months</item>
+    </string-array>
+
+    <string name="sold">Sold</string>
+    <string name="unsold">Unsold</string>
+
+    <string name="sold_unsold">Sold/Unsold</string>
+    <string name="sr_prd_reg_type_sr">sr_prd_reg_type</string>
+    <string name="PapperlessWarrantyApproval">Papperless Warranty Approval</string>
+    <string name="product_amount">Product Amt.</string>
+    <string name="additional_amt">Additional Amt.</string>
+    <string name="start_payment">Start Payment</string>
+    <string name="rejection_reason">Rejection Reason</string>
+    <string name="eng_rejection_reason">Eng Rejection Reason</string>
+    <string name="product_name">Product Name</string>
+    <string name="installation">Installation</string>
+    <string name="resolve_telephonically">Resolve Telephonically</string>
+    <string name="physical_condition">Physical Condition</string>
+    <string name="enter_mobile">Enter mobile</string>
+    <string name="serial_warranty_validate">Serial/Warranty Validate:</string>
+    <string name="edit_img">Edit Img</string>
+    <string name="serial_warranty_image">Serial/Warranty Image:</string>
+    <string name="product_invoice_images">Product/Invoice Images:</string>
+    <string name="enter_scm_code">Enter SCM Code</string>
+    <string name="electricity_failure_in_day_hrs">Electricity failure in Day(Hrs)</string>
+    <string name="repair_action">Repair Action</string>
+    <string name="approval_date_time">Approval Date/Time:</string>
+    <string name="serial_number_validate">Serial Number Validate:</string>
+    <string name="rejection_date_time">Rejection Date/Time:</string>
+    <string name="product_id">Product Id</string>
+    <string name="serial_no_validate">Serial No Validate:</string>
+    <string name="warranty_validate_upto">Warranty Validate Upto:</string>
+    <string name="refresh">Refresh</string>
+    <string name="amc_status">AMC Status</string>
+    <string name="warranty_void">Warranty Void</string>
+    <string name="warranty_void_reason">Warranty Void Reason</string>
+    <string name="problem_detail">Problem Detail</string>
+    <string name="repair_status">Repair Status</string>
+    <string name="discount_offer">Discount Offer</string>
+    <string name="discount_per">Discount Per</string>
+    <string name="estimation_id">Estimation ID</string>
+    <string name="inverter_repair">Inverter Repair</string>
+    <string name="discount">Discount(%):</string>
+    <string name="customer_link">Customer Link</string>
+    <string name="quotation_type">Quotation type</string>
+    <string name="inventory_is_not_available">Inventory is not available...</string>
+    <string name="part_status">Part Status</string>
+    <string name="part_group">Part Group</string>
+    <string name="do_payment">Do Payment</string>
+    <string name="payment_status">Payment Status</string>
+    <string name="total_amt">Total Amt</string>
+    <string name="quotation_status">Quotation Status</string>
+    <string name="retailer_sap">Retailer Sap</string>
+    <string name="partner_type">Partner Type</string>
+    <string name="actual_retailer_sap">Actual Retailer Sap</string>
+    <string name="actual_retailer_type">Actual Retailer Type</string>
+    <string name="partner_name">Partner Name</string>
+    <string name="generate_qr">Generate QR</string>
+    <string name="is_actual_retailer">Is Actual Partner</string>
+    <string name="old_retailer">Old Retailer</string>
+    <string name="new_serial">New Serial</string>
+    <string name="new_serial_no_empty">New Serial No empty</string>
+    <string name="old_serial_no_empty">Old Serial No empty</string>
+    <string name="faulty_part_repairable">faulty Part Repairable</string>
+    <string name="faulty_return">Faulty Return</string>
+    <string name="qr_code_scan">QR Code Scan</string>
+    <string name="receving_customer_faulty">Receving Customer Faulty</string>
+    <string name="customer_faulty">Customer Faulty</string>
+    <string name="cr_book_no">CR Book no.</string>
+    <string name="cr_no">CR No.</string>
+    <string name="battery_make">Battery Make</string>
+    <string name="payment_preview">Payment Preview</string>
+    <string name="cash_handing_charge">Cash Handing Charge</string>
+    <string name="customer_category">Category</string>
+    <string name="success">PAYMENT SUCCESSFUL</string>
+    <string name="session_expire">PAYMENT SESSION EXPIRED</string>
+    <string name="failed">PAYMENT FAILED</string>
+    <string name="payment_pending">PAYMENT PENDING</string>
+    <string name="transaction_no">Transaction No.</string>
+    <string name="bank_name">Bank Name</string>
+    <string name="branch_name">Branch Name</string>
+    <string name="ifsc_code">IFSC Code</string>
+    <string name="enter_branch_name">Enter Branch Name</string>
+    <string name="enter_ifsc_code">Enter IFSC Code</string>
+    <string name="transaction_id">Transaction Id</string>
+    <string name="chequeNo">Cheque No.</string>
+    <string name="cheque_number">Cheque number</string>
+    <string name="receive_customer_faulty">Receive Customer Faulty</string>
+    <string name="old_serial_nnumber_image">Old Serial \nNumber Image:</string>
+    <string name="enter_bank_name">Enter Bank Name</string>
+    <string name="invalidNewSerialNoNotInEngStock">The  serial number you entered is invalid.Please enter a valid serial number.</string>
+    <string name="invalidOldSerialNumber">This serial or partCode is not match. Please enter a valid new serial number or select another part.</string>
+
+    <string name="qts_discount_already_apply">Quotation Approved</string>
+    <string name="discount_already_apply">Discount already applied. Cash payment is not allowed.</string>
+    <string name="cap_alphabate">ABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
+    <string name="cap_alph_numaric">ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-</string>
+    <string name="transaction_missing_on_closer_msg">If you’ve already made the payment but the transaction ID is missing or button is visible, please go back and reopen the Service Request to refresh it. If it still doesn’t appear, please contact the admin for assistance.</string>
+    <string name="serialNoinputValidation">ABCDEFGHIJKLMNOPQRSTUVWXYZ0 -123456789</string>
+    <string name="verify">Verify</string>
+    <string name="invalid">INVALID</string>
+    <string name="valid">VALID</string>
+    <string name="successfully_refreshed">Successfully refreshed</string>
+    <string name="not_allowed_to_change_the_serial_no">Payment is already done.You can not validate the serial number now.</string>
+    <string name="part_code">Part Code</string>
+    <string name="type">Type</string>
+    <string name="serial_no">Serial No.</string>
+    <string name="total_ok_qty">Total Ok Qty :</string>
+    <string name="okQty">okqty</string>
+    <string name="faulty">faulty</string>
+    <string name="non_sn_return_inventory">Fresh Return</string>
+    <string name="sn_return_inventory">Fresh Return(SN)</string>
+    <string name="dispatch_faulty">Dispatch Faulty</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="enter_gst_no">Enter GST No...</string>
+    <string name="conf">Conf</string>
+    <string name="update_img">Update Img</string>
+    <string name="something_went_wrong">Somthing went wrong</string>
+    <string name="no_internet">No Internet connection was found.\nCheck your connection.</string>
+    <string name="not_applicable">Not Applicable</string>
+    <string name="verification_unsuccessful_please_tap_on_send_button_and_re_enter_correct_otp">verification unsuccessful - Please tap on send button and re- enter correct OTP</string>
+    <string name="otp_sent_successfully">OTP sent successfully on mobile number {</string>
+    <string name="invalidSerialValidateAgain">Entered serial number is not valid - revalidate the serial number again</string>
+    <string name="otp_very_successfully">OTP verification was successful for mobile number {</string>
+    <string name="priority_complaints">Priority Service Request</string>
+    <string name="invalid_phone_number">Invalid Phone Number, Please enter the registered mobile number of the partner.</string>
+    <string name="status_not_ok">Status: NOT OK </string>
+    <string name="status_ok">Status: OK </string>
+    <string name="status_na">Status: NA </string>
+    <string name="not_scanned">DummyGnt</string>
+    <string name="scan_flag">Scan Flag:</string>
+    <string name="fresh_faulty">Fresh Faulty</string>
+    <string name="search_by_name_part_code_serial">Search by name/part-code/serial</string>
+    <string name="attach_serial">attach serial</string>
+    <string name="attach_serial_cap">Attach Serial</string>
+
+    <string-array name="sold">
+        <item>Please Select</item>
+        <item>Sold</item>
+        <item>Unsold</item>
+    </string-array>
+
+
+    <string-array name="paperless_wty_sp">
+        <item>Please Select</item>
+        <item>YES</item>
+        <item>NO</item>
+    </string-array>
+
+    <string-array name="doc_avail_sp">
+        <item>Please Select</item>
+        <item>YES</item>
+        <item>NO</item>
+    </string-array>
+
+    <string-array name="product_sell_status">
+        <item>Product Sold</item>
+        <item>Product Unsold</item>
+    </string-array>
+
+</resources>

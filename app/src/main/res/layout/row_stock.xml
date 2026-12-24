@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="40dp"
+    xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <LinearLayout
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:textColor="@color/black"
+            android:padding="2dp"
+            android:textSize="11sp"
+            android:id="@+id/snoTextView"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="center"
+            android:layout_weight=".5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_index_circle"/>
+        <TextView
+            android:background="@color/appthemeColor"
+            android:layout_width=".5dp"
+            android:layout_height="match_parent" />
+        <TextView
+            android:textColor="@color/black"
+            android:padding="2dp"
+            android:fontFamily="@font/lato_bold"
+            android:id="@+id/partIdTextView"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:layout_weight=".7"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            />
+        <TextView
+            android:background="@color/appthemeColor"
+            android:layout_width=".5dp"
+            android:layout_height="match_parent" />
+        <TextView
+            android:textColor="@color/black"
+            android:padding="2dp"
+            android:fontFamily="@font/lato_bold"
+            android:id="@+id/partNameTextView"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:minHeight="@dimen/_40sdp"
+            android:layout_weight="1.6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"/>
+
+        <TextView
+            android:background="@color/appthemeColor"
+            android:layout_width=".5dp"
+            android:layout_height="match_parent" />
+        <TextView
+            android:textColor="@color/black"
+            android:fontFamily="@font/lato_bold"
+            android:padding="2dp"
+            android:textSize="11sp"
+            android:id="@+id/qtyFreshTextView"
+            android:gravity="center"
+            android:layout_weight=".7"
+            android:layout_width="0dp"
+            android:background="@drawable/bg_fresh_stock"
+            android:layout_height="match_parent"/>
+        <TextView
+            android:background="@color/appthemeColor"
+            android:layout_width=".5dp"
+            android:layout_height="match_parent" />
+
+        <TextView
+            android:textColor="@color/black"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="11sp"
+            android:padding="2dp"
+            android:id="@+id/qtyFaultyTextView"
+            android:gravity="center"
+            android:layout_weight=".7"
+            android:layout_width="0dp"
+            android:background="@drawable/bg_faulty_stock"
+            android:layout_height="match_parent"/>
+
+        <TextView
+            android:background="@color/appthemeColor"
+            android:layout_width=".5dp"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:id="@+id/addSerial"
+            android:layout_margin="@dimen/_5sdp"
+            android:src="@drawable/baseline_control_point_24"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft=".5dp"
+            android:layout_weight=".7"
+            android:background="#F0F8F1"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="@string/attach_serial"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_gravity="bottom"
+        android:layout_width="match_parent"
+        android:layout_height=".5dp"
+        android:background="@color/appthemeColor"/>
+
+</FrameLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layoutDirection="ltr"
+    android:minHeight="40dp">
+
+    <LinearLayout
+        android:id="@+id/child_row"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/partcode_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1.5"
+            android:gravity="center"
+            android:padding="2dp" />
+
+        <TextView
+            android:layout_width=".5dp"
+            android:layout_height="match_parent"
+            android:background="@color/text_color" />
+
+        <TextView
+            android:id="@+id/serial_no_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1.3"
+            android:gravity="center"
+            android:padding="2dp" />
+
+        <TextView
+            android:layout_width=".5dp"
+            android:layout_height="match_parent"
+            android:background="@color/text_color" />
+
+        <TextView
+            android:id="@+id/part_name_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1.5"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="3"
+            android:padding="2dp" />
+
+        <TextView
+            android:layout_width=".5dp"
+            android:layout_height="match_parent"
+            android:background="@color/text_color" />
+
+
+        <TextView
+            android:id="@+id/qty_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1.7"
+            android:gravity="center"
+            android:padding="2dp" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E5E7EB" />
+
+</LinearLayout>

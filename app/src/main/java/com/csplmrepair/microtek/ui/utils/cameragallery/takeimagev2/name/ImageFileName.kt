@@ -1,0 +1,7 @@
+package com.csplmrepair.microtek.ui.utils.cameragallery.takeimagev2.name
+
+enum class ImageFileName {
+    EARTHING_IMG ,PRODUCT_IMG,WRITING_IMG, ACDB_IMG, DCDB_IMG, PANEL_ANGAL_IMG, CONECTION_IMG, PANEL_GROUTING,
+    PRODUCT_ROOM_CONDITION, DC_BREAKER,AC_OUTPUT_BREAKER,INPUT_AC_BREAKER
+
+}

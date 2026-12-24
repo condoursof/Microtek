@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:background="#ecf0f1"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_marginRight="2dp"
+        android:background="#ecf0f1"
+        android:orientation="vertical" >
+
+        <TextView
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:background="#acacaa"
+            android:fontFamily="sans-serif-condensed"
+            android:gravity="center"
+            android:text="Customer Detail"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Complaint No.:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/all_job"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/separator"
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Name :"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/all_NAME"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Phone :"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/all_PHONE"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Address :"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/all_address"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="NA"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:background="#acacaa"
+            android:fontFamily="sans-serif-condensed"
+            android:gravity="center"
+            android:text="Product/Problem Detail"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Serial No.:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/csrno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Model:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/model"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Warranty Status:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/war_st"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Warranty End Date:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/war_ed_dt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text=""
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Problem Detail:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/cpdeatil"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="NA"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Status :"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/all_status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="NA"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0.05dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Problem Observe:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/cpobserv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="NA"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:background="#acacaa"
+            android:fontFamily="sans-serif-condensed"
+            android:gravity="center"
+            android:text="Repair Detail"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Found OK:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/cfok"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:padding="5dp"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Reason:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/aReason"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/part_consume1"
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:padding="5dp"
+            android:layout_marginBottom="0dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Solution Given:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/csgiven"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0dp"
+            android:padding="5dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Modification Done:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/Cmdone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0dp"
+            android:padding="5dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Battery Make:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/Cbmake"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="0.1dp"
+            android:background="@android:color/darker_gray"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="0dp"
+            android:padding="5dp"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:layout_weight="0.35"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:text="Battery Rating:"
+                android:textColor="@color/uclaBlue"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/Cbrating"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.65"
+                android:fontFamily="sans-serif-condensed"
+                android:gravity="left"
+                android:textColor="@color/lightSlateGray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,1244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/bottomSheetLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="105dp"
+            android:background="@android:color/white"
+            android:orientation="vertical"
+            android:padding="@dimen/size_5">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="185dp"
+                app:cardElevation="6dp"
+                android:layout_margin="3dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/viewPager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:id="@+id/dotsLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal" />
+
+            <TextView
+                android:id="@+id/text_complaint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_7ssp"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:fontFamily="@font/lato_bold"
+                android:padding="@dimen/size_5"
+                android:text="Pending All"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/complaint_pending"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_circle"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/imgIcon"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/task_list"
+                                app:tint="@color/approval_pending_color" />
+
+                            <TextView
+                                android:id="@+id/pending_jobs"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Pending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/complaint_frt"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_blue"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/imgFrt"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/task_list"
+                                app:tint="@color/approval_pending_color" />
+
+                            <TextView
+                                android:id="@+id/pending_frt"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Pending\nFRT"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/priority_pending"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_blue"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/priorityIcon"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/task_list"
+                                app:tint="@color/appColor" />
+
+                            <TextView
+                                android:id="@+id/priority_jobs"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Priority\nSR"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/complaint_closed"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_green"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/comp_closed"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/closed"
+                                app:tint="@color/approve_color"
+
+                                />
+
+                            <TextView
+                                android:id="@+id/closed_jobs"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Closed"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/complaint_approvalPending"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_blue"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/comp_approval"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/amc_list"
+                                app:tint="@color/appColor" />
+
+                            <TextView
+                                android:id="@+id/pfa_jobs"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Approval\nPending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/pnaLayout"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_red"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/pna_img"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/pna"
+                                app:tint="@color/reject_color" />
+
+                            <TextView
+                                android:id="@+id/pna_jobs"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="PNA"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/rpl_approved_lty"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_green"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/image_rpl"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/approved"
+                                app:tint="@color/approve_color" />
+
+                            <TextView
+                                android:id="@+id/rpl_job_count_tv"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="RPL\nApproved"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/comp_cancel_pending_lty"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_circle"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/cancel_pending"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/amc_pending"
+                                app:tint="@color/approval_pending_color" />
+
+                            <TextView
+                                android:id="@+id/comp_cancel_pending_count"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Cancel\nPending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_7ssp"
+                android:fontFamily="@font/lato_bold"
+                android:padding="@dimen/size_5"
+                android:text="AMC"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RelativeLayout
+                        android:id="@+id/complaint_amc_pending"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconContainer"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_blue">
+
+                            <ImageView
+                                android:id="@+id/amc_pending"
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/approved"
+                                app:tint="@color/appColor" />
+
+                            <TextView
+                                android:id="@+id/amc_jobs"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconContainer"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="AMC\nPending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/complaint_amc_closed"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconAMC"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_red">
+
+                            <ImageView
+                                android:id="@+id/amc_closed"
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/amc_close"
+                                app:tint="@color/reject_color" />
+
+                            <TextView
+                                android:id="@+id/amc_closed_jobs"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconAMC"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="AMC\nClosed"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/approvalPendingAMCLayout"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconApproval"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_green">
+
+                            <ImageView
+                                android:id="@+id/amc_approval"
+                                android:layout_width="45dp"
+                                android:layout_height="45dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/amc_pending"
+                                app:tint="@color/approve_color" />
+
+                            <TextView
+                                android:id="@+id/approvalPendingAMCCount"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:text="0"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconApproval"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Approval\nPending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/new_amc_layout"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconAmcNew"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_circle">
+
+                            <ImageView
+                                android:id="@+id/amc_new"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/product_new"
+                                app:tint="@color/approval_pending_color" />
+
+                            <TextView
+                                android:id="@+id/new_amc_job"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:text="0"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp"
+                                android:visibility="gone" />
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconAmcNew"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="New\nAMC"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_7ssp"
+                android:fontFamily="@font/lato_bold"
+                android:padding="@dimen/size_5"
+                android:text="Installation"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/size_5"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="#fde7d2"
+                    app:cardCornerRadius="@dimen/size_15"
+                    app:cardElevation="@dimen/size_5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:id="@+id/installation_cencel_pending_lty"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight=".5"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:src="@drawable/ic_clock"
+                                android:textStyle="normal|bold" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_60sdp"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/lato_bold"
+                                    android:gravity="center_vertical"
+                                    android:paddingStart="@dimen/size_5"
+                                    android:text="Cancel Pending"
+                                    android:textColor="@color/approval_pending_color" />
+
+                                <TextView
+                                    android:id="@+id/cancel_pending_install_count"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/lato_bold"
+                                    android:gravity="center_vertical"
+                                    android:paddingStart="@dimen/size_5"
+                                    android:text="(0)"
+                                    android:textColor="@color/approval_pending_color" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/size_5"
+                    android:layout_weight="1"
+                    android:visibility="invisible"
+                    app:cardBackgroundColor="#d4ecd4"
+                    app:cardCornerRadius="@dimen/size_15"
+                    app:cardElevation="@dimen/size_5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+
+                            <ImageView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight=".5"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:src="@drawable/ic_closed_"
+                                android:textStyle="normal|bold" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/_60sdp"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/lato_bold"
+                                    android:paddingStart="@dimen/size_5"
+                                    android:text="Closed"
+                                    android:textColor="@color/approve_color" />
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/lato_bold"
+                                    android:paddingStart="@dimen/size_5"
+                                    android:text="(0)"
+                                    android:textColor="@color/approve_color" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </androidx.cardview.widget.CardView>
+
+
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/installation_pending"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_red"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/pending_inst"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/installation"
+                                app:tint="@color/reject_color" />
+
+                            <TextView
+                                android:id="@+id/pending_install"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:text="5"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Pending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/installation_closed"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_green"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/closed_inst"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/closed"
+                                app:tint="@color/approve_color" />
+
+                            <TextView
+                                android:id="@+id/closed_install"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:text="5"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Closed"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/installationApprovalPendingLty"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <FrameLayout
+                            android:layout_width="65dp"
+                            android:layout_height="65dp"
+                            android:background="@drawable/bg_icon_blue"
+                            android:foregroundGravity="center">
+
+                            <ImageView
+                                android:id="@+id/approve_inst"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/pna"
+                                app:tint="@color/appColor" />
+
+                            <TextView
+                                android:id="@+id/installationApprovalPendinCount"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:layout_gravity="top|end"
+                                android:background="@drawable/bg_badge_red"
+                                android:fontFamily="sans-serif-bold"
+                                android:gravity="center"
+                                android:text="5"
+                                android:textColor="#FFFFFF"
+                                android:textSize="10sp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Approval\nPending"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/trc_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_7ssp"
+                    android:fontFamily="@font/lato_bold"
+                    android:padding="@dimen/size_5"
+                    android:text="TRC"
+                    android:textColor="#000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RelativeLayout
+                        android:id="@+id/trc_layout"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconTRC"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_red">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_pending_"
+                                app:tint="#ff0000" />
+
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconTRC"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="TRC Complaint\nCreate"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/trc_layout1"
+                        android:layout_width="130dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:background="@drawable/service_card_bg"
+                        android:elevation="3dp">
+
+                        <!-- Floating Icon Background -->
+                        <FrameLayout
+                            android:id="@+id/iconTRCRepair"
+                            android:layout_width="130dp"
+                            android:layout_height="85dp"
+                            android:layout_centerHorizontal="true"
+                            android:background="@drawable/bg_icon_amc_circle">
+
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_brake"
+                                app:tint="#FAA04C" />
+
+                        </FrameLayout>
+
+                        <!-- Text Content -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/iconTRCRepair"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="TRC Complaint\nRepair"
+                            android:textAlignment="center"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginBottom="10dp"
+                android:layout_weight=".02" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/activity_horizontal_margin"
+                android:paddingRight="@dimen/activity_horizontal_margin"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="#eff8ef"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".5"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="10dp"
+                            android:textStyle="normal|bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_90sdp"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-condensed"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:text="Approval Pending"
+                                android:textColor="@color/approve_color"
+                                android:textSize="15dp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-condensed"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:text=""
+                                android:textColor="@color/approve_color"
+                                android:textSize="15dp"
+                                android:textStyle="normal|bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".01" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@color/white"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".5"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="10dp"
+                            android:textStyle="normal|bold"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="70dp"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-condensed"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:text="Closed"
+                                android:textColor="@color/approval_pending_color"
+                                android:textSize="15dp"
+                                android:textStyle="normal|bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-condensed"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="10dp"
+                                android:text="(10)"
+                                android:textColor="@color/approval_pending_color"
+                                android:textSize="15dp"
+                                android:textStyle="normal|bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="85dp"
+        android:contentDescription="Add"
+        android:src="@drawable/invoiceflot"
+        app:backgroundTint="@color/appColor"
+        app:tint="@android:color/white" />
+
+</FrameLayout>
+

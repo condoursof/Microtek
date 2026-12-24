@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/childlayoutitem"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/rect_box_gray"
+    android:orientation="vertical"
+    android:visibility="visible">
+
+    <LinearLayout
+        android:id="@+id/problemObsLty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:text="@string/problem_observed" />
+
+        <TextView
+            android:id="@+id/probObserSpinner"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+          />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/solGivenLty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cusDetail_divider">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:text="@string/solution_given" />
+
+        <TextView
+            android:id="@+id/solGivenSpinner"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+             />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/partNameLty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cusDetail_divider">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:text="@string/part" />
+
+        <TextView
+            android:id="@+id/payPartName"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/customerFaultyLty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:text="@string/customer_faulty"
+            />
+
+        <TextView
+            android:id="@+id/customerFaultyTv"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/customerFaultyPartLty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+     >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:text="@string/receving_customer_faulty"
+            />
+
+        <TextView
+            android:id="@+id/customerFaultyPart"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            />
+
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/partSerialNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:fontFamily="@font/lato_bold"
+        android:gravity="start|center"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:hint="@string/qr_code_scan"
+        android:inputType="text"
+        android:paddingStart="5dp"
+        android:enabled="false"
+        android:textColor="@color/appColor"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="0.2dp"
+        android:layout_marginLeft="20dp"
+        android:background="@color/black" />
+
+    <LinearLayout
+        android:id="@+id/faulty_part_return_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0.05dp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:text="@string/faulty_return"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/faultyPartReturnTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:entries="@array/YNList"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start"
+            android:spinnerMode="dialog"
+            android:textColor="@color/black"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/priceLinLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:text="@string/price"
+            android:textColor="#000000"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/priceTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            android:textColor="@color/appColor"
+            android:textSize="13sp" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/pcbRepairableLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:padding="2dp"
+            android:text="@string/faulty_part_repairable"
+            android:textColor="#000000"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/pcb_repair_val"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:editable="false"
+            android:focusable="false"
+            android:fontFamily="@font/lato_bold"
+            android:textColor="@color/appColor"
+            android:textSize="13sp" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/qtyLinLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:text="@string/quantity"
+            android:textColor="#000000"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/quantityEditText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:inputType="number"
+            android:paddingLeft="5dp"
+            android:text="1"
+            android:enabled="false"
+            android:textColor="@color/appColor"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/old_serial_txt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/lato_bold"
+        android:hint="@string/old_serial_no_empty"
+        android:textColor="@color/appColor"
+        android:textSize="13sp"
+        android:layout_marginLeft="@dimen/_20sdp"
+        />
+
+    <LinearLayout
+        android:id="@+id/new_SerialLinLay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_weight="0.35"
+            android:fontFamily="@font/lato_bold"
+            android:gravity="start|center"
+            android:text="@string/new_serial"
+            android:textColor="#000000"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/new_serial_txt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:fontFamily="@font/lato_bold"
+            android:textColor="@color/appColor"
+            android:textSize="13sp"
+            android:enabled="false"
+            android:hint="@string/new_serial_no_empty"
+          />
+
+    </LinearLayout>
+
+
+</LinearLayout>
+</layout>

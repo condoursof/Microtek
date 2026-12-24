@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/strokecolor"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/_7sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/service_card_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/in_layout"
+        android:layout_weight="1"
+        android:paddingHorizontal="@dimen/_7sdp"
+        android:paddingVertical="@dimen/_7sdp"
+        android:layout_marginTop="5dp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_weight=".5"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:visibility="visible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lato_bold"
+                android:textSize="14dp"
+                android:text="IN STATUS"
+                android:textColor="@color/approve_color"
+                android:textStyle="bold|normal"
+                android:layout_centerInParent="true" />
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:id="@+id/in_status_getter"
+                android:src="@drawable/ic_global"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                app:tint="@color/approve_color"
+                />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_weight="3.5"
+            android:paddingHorizontal="@dimen/_5sdp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@+id/loct2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:orientation="vertical" >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_pin"
+                    app:tint="@color/approve_color"
+                    android:layout_marginEnd="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_margin="1dp"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="left|center"
+                    android:text="Location"
+                    android:textSize="12sp"
+                    android:textColor="#000"
+                    android:textStyle="bold|normal"
+                    android:typeface="sans" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/location_in"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left|center"
+                android:text="location"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:textSize="12sp"
+                android:typeface="sans" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".02"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:background="@color/grey_text"
+                android:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_clander"
+                    app:tint="@color/approve_color"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_margin="1dp"
+                    android:fontFamily="@font/lato_bold"
+                    android:textColor="#000"
+                    android:gravity="center_vertical"
+                    android:text="Date/Time"
+                    android:textSize="11sp"
+                    android:textStyle="bold|normal"
+                    android:typeface="sans" />
+            </LinearLayout>
+
+
+
+            <TextView
+                android:id="@+id/timestamp_in"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left|center"
+                android:text="time date"
+                android:textSize="12sp"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:typeface="sans" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".02"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:background="@color/grey_text"
+                android:visibility="visible" />
+
+            <LinearLayout
+                android:id="@+id/in_button"
+                android:layout_width="130dp"
+                android:layout_height="45dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_margin="@dimen/_7sdp"
+                android:background="@drawable/button_color_bg">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_date"
+                    app:tint="@color/white"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="START DAY"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:background="@drawable/service_card_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/out_layout"
+        android:layout_weight="1"
+        android:paddingHorizontal="@dimen/_7sdp"
+        android:paddingVertical="@dimen/_7sdp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="90dp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_weight=".5"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:visibility="visible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OUT STATUS"
+                android:textSize="14sp"
+                android:fontFamily="@font/lato_bold"
+                android:textColor="@color/holo_red_dark"
+                android:textStyle="bold|normal"
+                android:layout_centerInParent="true" />
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:id="@+id/out_status_getter"
+                android:src="@drawable/ic_global"
+                android:layout_alignParentRight="true"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_alignParentEnd="true"
+                app:tint="@color/holo_red_dark"/>
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_weight="3.5"
+            android:paddingHorizontal="@dimen/_5sdp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@+id/loct"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:orientation="vertical" >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_pin"
+                    app:tint="@color/holo_red_dark"
+                    android:layout_marginEnd="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_margin="1dp"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="left|center"
+                    android:textColor="#000"
+                    android:text="Location"
+                    android:textSize="12sp"
+                    android:textStyle="bold|normal"
+                    android:typeface="sans" />
+
+            </LinearLayout>
+
+
+
+
+            <TextView
+                android:id="@+id/location_out"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left|center"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:text="location"
+                android:textSize="15sp"
+                android:typeface="sans" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".02"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:background="@color/grey_text"
+                android:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_clander"
+                    app:tint="@color/holo_red_dark"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_margin="1dp"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center_vertical"
+                    android:text="Date/Time"
+                    android:textColor="#000"
+                    android:textSize="12sp"
+                    android:textStyle="bold|normal"
+                    android:typeface="sans"
+                    />
+
+            </LinearLayout>
+
+
+
+            <TextView
+                android:id="@+id/timestamp_out"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/lato_bold"
+                android:gravity="left|center"
+                android:text="time date"
+                android:textSize="15sp"
+                android:typeface="sans"
+                android:layout_marginHorizontal="@dimen/_5sdp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".02"
+                android:background="@color/grey_text"
+                android:visibility="visible"
+                android:layout_marginHorizontal="@dimen/_5sdp"/>
+
+            <LinearLayout
+                android:id="@+id/out_button"
+                android:layout_width="130dp"
+                android:layout_height="45dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_margin="@dimen/_7sdp"
+                android:background="@drawable/bg_button_red">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_date"
+                    app:tint="@color/white"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:fontFamily="sans-serif-medium"
+                    />
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="END DAY"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
