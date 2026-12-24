@@ -4371,7 +4371,7 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
             jsonObject.put("serial_no", serial_no.getText().toString());
             jsonObject.put("warranty_status", installationModel.getWarrantyStatus());
             jsonObject.put("model", installationModel.getModelname());
-            jsonObject.put("model_id", installationModel.getModel());
+            jsonObject.put("model_id", installationModel.getModel_id());
             jsonObject.put("product_id", installationModel.getProduct_id());
             jsonObject.put("product_name", installationModel.getProduct_name());
             jsonObject.put("repair_status", repairStatusList.get(status.getSelectedItemPosition()).getStatus_id());
@@ -4965,7 +4965,7 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
                 jsonObject.put("serial_no", serial_no.getText().toString());
                 jsonObject.put("warranty_status", installationModel.getWarrantyStatus());
                 jsonObject.put("model", installationModel.getModelname());
-                jsonObject.put("model_id", installationModel.getModel());
+                jsonObject.put("model_id", installationModel.getModel_id());
                 jsonObject.put("product_id", installationModel.getProduct_id());
                 jsonObject.put("product_name", installationModel.getProduct_name());
                 jsonObject.put("repair_status", repairStatusList.get(status.getSelectedItemPosition()).getStatus_id());
@@ -5218,6 +5218,11 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
         super.onActivityResult(requestCode, resultCode, data);
 
         IntentResult intentResult = IntentIntegrator.parseActivityResult(requestCode, resultCode, data);
+
+        if(requestCode== Constant.REFRESH_INSTALLATION){
+            setResult(Constant.REFRESH_INSTALLATION, data);
+            finish();
+        }
 
         if (requestCode== Constant.PENDING_RETURN) {
             if(resultCode==Constant.PENDING_RETURN){
@@ -5999,7 +6004,7 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
                 installationModel.setModelname(obj.get("model").toString());
                 installationModel.setSr_appr_jobwise(obj.get("sr_appr_jobwise").toString());
                 model.setText(obj.get("model").toString());
-                installationModel.setModel(obj.get("model_id").toString());
+                installationModel.setModel_id(obj.get("model_id").toString());
                 installationModel.setWarrantyStatus(obj.getString("warranty_status"));
                 //pending_reason.setText(obj.get("pending_reason").toString());
                 date_installation.setText(Utils.getCurrentDate());

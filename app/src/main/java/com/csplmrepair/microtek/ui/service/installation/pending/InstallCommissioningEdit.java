@@ -6752,7 +6752,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             jsonObject.put("serial_no", serial_no.getText().toString());
             jsonObject.put("warranty_status", installationModel.getWarrantyStatus());
             jsonObject.put("model", installationModel.getModelname());
-            jsonObject.put("model_id", installationModel.getModel());
+            jsonObject.put("model_id", installationModel.getModel_id());
             jsonObject.put("product_id", installationModel.getProduct_id());
             jsonObject.put("product_name", installationModel.getProduct_name());
             jsonObject.put("repair_status", repairStatusList.get(status.getSelectedItemPosition()).getStatus_id());
@@ -6911,7 +6911,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
         }
 
 
-        if (remark.getText().isEmpty()) {
+        if (remark.getText().toString().isEmpty()) {
             Toast.makeText(this, "Please Enter Remark.", Toast.LENGTH_SHORT).show();
             saveBtnGONE(false);
             return false;
@@ -7349,7 +7349,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
                 jsonObject.put("serial_no", serial_no.getText().toString());
                 jsonObject.put("warranty_status", installationModel.getWarrantyStatus());
                 jsonObject.put("model", installationModel.getModelname());
-                jsonObject.put("model_id", installationModel.getModel());
+                jsonObject.put("model_id", installationModel.getModel_id());
                 jsonObject.put("product_id", installationModel.getProduct_id());
                 jsonObject.put("product_name", installationModel.getProduct_name());
                 jsonObject.put("repair_status", repairStatusList.get(status.getSelectedItemPosition()).getStatus_id());
@@ -7566,7 +7566,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             serial_no.setText(contentValues.getAsString("serial_no"));  //set serial that is for user.
             model.setText(contentValues.getAsString("model")); //set model for user.
             model_id = contentValues.getAsString("model_id");
-            installationModel.setModel(model_id);
+            installationModel.setModel_id(model_id);
             installationModel.setModelname(contentValues.getAsString("model"));
             installationModel.setWarrantyStatus(contentValues.getAsString("warranty_status"));
             if (contentValues.getAsString("dop").equalsIgnoreCase("0000-00-00")) {
@@ -7605,6 +7605,11 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
         super.onActivityResult(requestCode, resultCode, data);
 
         IntentResult intentResult = IntentIntegrator.parseActivityResult(requestCode, resultCode, data);
+
+        if(requestCode== Constant.REFRESH_INSTALLATION){
+            setResult(Constant.REFRESH_INSTALLATION, data);
+            finish();
+        }
 
         if (requestCode== Constant.PENDING_RETURN) {
             if(resultCode==Constant.PENDING_RETURN){
@@ -8420,7 +8425,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
                 installationModel.setModelname(obj.get("model").toString());
                 installationModel.setSr_appr_jobwise(obj.get("sr_appr_jobwise").toString());
                 model.setText(obj.get("model").toString());
-                installationModel.setModel(obj.get("model_id").toString());
+                installationModel.setModel_id(obj.get("model_id").toString());
                 installationModel.setWarrantyStatus(obj.getString("warranty_status"));
                 //pending_reason.setText(obj.get("pending_reason").toString());
                 date_installation.setText(Utils.getCurrentDate());

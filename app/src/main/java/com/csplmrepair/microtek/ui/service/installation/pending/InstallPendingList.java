@@ -167,6 +167,7 @@ public class InstallPendingList extends BaseActivity<InsPendingListBinding, View
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if(requestCode== Constant.REFRESH_INSTALLATION){
+            Toast.makeText(this, "data refresh", Toast.LENGTH_SHORT).show();
             dataSyncService.getMethod(SharedPere.Companion.getBaseUrl()+WebApi.GET_INSTALLATION_DATA+sharedPrefs.getEngId(), 4);
         }
     }
