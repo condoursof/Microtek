@@ -154,6 +154,7 @@ public class ValidateInstallationRequest extends BaseActivity<ActivityInstallati
         initObserver();
         initDatasync();
 
+
     }
 
     private void initLauncher() {
@@ -483,6 +484,9 @@ public class ValidateInstallationRequest extends BaseActivity<ActivityInstallati
 
         binding.saveBtn.setOnClickListener(view -> {
 
+
+          //  clickedTest(true);
+
             /*OTP validation*/
             if(complaintMasterModel.getProd_mobile_validate().equalsIgnoreCase("Y") && !validated){
                 Toast.makeText(this, "Please validate mobile", Toast.LENGTH_SHORT).show();
@@ -508,7 +512,17 @@ public class ValidateInstallationRequest extends BaseActivity<ActivityInstallati
                 }
             }
 
+
         });
+    }
+
+    private void clickedTest(boolean b){
+        /*if(b){
+           // setResultBackIntent();
+        }
+        else{*/
+
+       // }
     }
     private String imagesJsonArrayString() {
 
@@ -1341,17 +1355,7 @@ public class ValidateInstallationRequest extends BaseActivity<ActivityInstallati
                                 setResult(1001, intent);
                                 finish();
                             } else {
-
-
-                                if (job_type.equalsIgnoreCase("InallComm") || job_type.equalsIgnoreCase("Inall")) {
-                                    Intent intent = new Intent(ValidateInstallationRequest.this, InstallPendingList.class);
-                                    setResult(Constant.REFRESH_INSTALLATION, intent);
-                                }  else{
-                                    Intent intent = new Intent(ValidateInstallationRequest.this, MainActivity.class);
-                                    startActivity(intent);
-                                }
-
-                                finish();
+                                setResultBackIntent();
                             }
                             Toast.makeText(ValidateInstallationRequest.this, status, Toast.LENGTH_SHORT).show();
                         }
@@ -2096,6 +2100,23 @@ public class ValidateInstallationRequest extends BaseActivity<ActivityInstallati
         } else {
             // Toast.makeText(PendingEdit.this, "Please Connect to internet", Toast.LENGTH_SHORT).show();
         }
+    }
+
+    private void setResultBackIntent() {
+        if (job_type.equalsIgnoreCase("InallComm") || job_type.equalsIgnoreCase("Inall")) {
+
+            Intent resultIntent = new Intent();
+           // resultIntent.putExtra("result_data", "");
+            setResult(RESULT_OK, resultIntent);
+            finish();
+        }
+        else{
+            Intent intent = new Intent(ValidateInstallationRequest.this, MainActivity.class);
+            startActivity(intent);
+            finish();
+        }
+
+
     }
 
     @Override

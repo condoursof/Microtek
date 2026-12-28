@@ -400,7 +400,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
         initRequest();
         setupRescheduleCalendar();
         setupRescheduleTimePicker();
-        initProductDetails();
+       // initProductDetails();
 
     }
 
@@ -1134,7 +1134,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
                         binding.customerLayout.setVisibility(GONE);
                         binding.productLayout.setVisibility(GONE);
-                        binding.webViewFoc.setVisibility(GONE);
+                      //  binding.webViewFoc.setVisibility(GONE);
                        // windowCloseWebView();
 
                         switch (tab.getPosition()) {
@@ -1172,10 +1172,10 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
                                 break;
 
-                            case 2:
+                         /*   case 2:
                                 binding.webViewFoc.setVisibility(VISIBLE);
                                 setUpWebView();
-                                break;
+                                break;*/
 
                         }
                     }
@@ -2502,8 +2502,8 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
     }
     private void initProductDetails() {
 
-        /*24-Dec-2026*/
-       /* binding.productDetails.emptyProductLayout.setVisibility(VISIBLE);
+
+        binding.productDetails.emptyProductLayout.setVisibility(VISIBLE);
         binding.productDetails.productListContainer.setVisibility(GONE);
         binding.productDetails.btnAddProduct.setVisibility(GONE);
 
@@ -2513,13 +2513,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
         binding.productDetails.btnAddProduct.setOnClickListener(
                 v -> addNewProduct()
-        );*/
-
-
-        binding.productDetails.emptyProductLayout.setVisibility(GONE);
-        binding.productDetails.productListContainer.setVisibility(VISIBLE);
-        binding.productDetails.btnAddProduct.setVisibility(GONE);
-        addNewProduct();
+        );
 
     }
 
@@ -2536,14 +2530,11 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             }
         }
 
-        /*24-Dec-2026*/
-        /*binding.productDetails.emptyProductLayout.setVisibility(GONE);
-        binding.productDetails.productListContainer.setVisibility(VISIBLE);*/
 
         binding.productDetails.emptyProductLayout.setVisibility(GONE);
         binding.productDetails.productListContainer.setVisibility(VISIBLE);
 
-         productBinding = ItemCommissioningProductBinding.inflate( LayoutInflater.from(this),
+        productBinding = ItemCommissioningProductBinding.inflate( LayoutInflater.from(this),
                                                                                                   binding.productDetails.productListContainer,
                                                                                     false);
         View productView = productBinding.getRoot();
@@ -2578,6 +2569,11 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
         TextView btnSaveProduct =
                 productView.findViewById(R.id.btnSaveProduct);
 
+        etSerialNumber.setText(installationModel.getSerial_no());
+        etSerialNumber.setEnabled(false);
+
+
+
         barcode.setOnClickListener(v -> {
             Intent intent = new Intent(this, NewScanActivity.class);
             intent.putExtra("activity", "CommissioningEdit");
@@ -2610,7 +2606,6 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
 
         /*24-Dec-2026 - Added start*/
-
         productBinding.productTitleLty.setVisibility(GONE);
         productBinding.serialTitle.setVisibility(GONE);
         productBinding.serialScanEdLty.setVisibility(GONE);
@@ -2628,8 +2623,8 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             String model = tvProductModel.getText().toString().trim();
 
 
-            /*24-Dec-2026 - Added start*/
-           /* if (TextUtils.isEmpty(serialNumber)) {
+            /*28Dec2026*/
+            /*  if (TextUtils.isEmpty(serialNumber)) {
 
                 etSerialNumber.setError("Enter serial number");
                 etSerialNumber.requestFocus();
@@ -2647,7 +2642,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
                 return;
             }*/
 
-            /*End */
+
 
             if (!validateDynamicAttributes(productBinding)) {
                 return;
@@ -5546,7 +5541,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
     private void validateFromServer(String serial) {
 
-        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest(Request.Method.GET, SharedPere.Companion.getBaseUrl() + WebApi.GET_SERIAL_VALIDATE + serial,
+        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest(Request.Method.GET, SharedPere.Companion.getBaseUrl() + WebApi.GET_SERIAL_VALIDATE + "serial_no=" + serial,
                 response -> {
                     parseResponse(response);
                 }, error -> {
@@ -6175,7 +6170,7 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             i.putExtra("id", job_no);
             i.putExtra("serial_no", installationModel.getSerial_no());
             i.putExtra("job_type","InallComm");
-            startActivityForResult(i,2001);
+            startActivityForResult(i, 207);
         }
 
         else if (view.getId() == R.id.save) {
@@ -7611,6 +7606,19 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
             finish();
         }
 
+        if (requestCode == 207 && resultCode == RESULT_OK) {
+
+            Intent resultIntent = new Intent();
+
+            resultIntent.putExtra(
+                    "result_data",
+                    data.getStringExtra("result_data")
+            );
+
+            setResult(RESULT_OK, resultIntent);
+            finish();
+        }
+
         if (requestCode== Constant.PENDING_RETURN) {
             if(resultCode==Constant.PENDING_RETURN){
                 Toast.makeText(this, "Payment Successful...", Toast.LENGTH_SHORT).show();
@@ -8575,10 +8583,13 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
 
                 /*Add Product */
 
-               // viewModel.productAttribute("14","M1808");
-                viewModel.productAttribute(installationModel.getProduct_id(),installationModel.getModel_id());
+                binding.productDetails.emptyProductLayout.setVisibility(GONE);
+                binding.productDetails.productListContainer.setVisibility(VISIBLE);
+                binding.productDetails.btnAddProduct.setVisibility(GONE);
+                addNewProduct();
 
-
+                viewModel.productAttribute("14","M1808");
+              //  viewModel.productAttribute(installationModel.getProduct_id(),installationModel.getModel_id());
 
             }
         }

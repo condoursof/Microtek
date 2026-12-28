@@ -47,7 +47,9 @@ public class WebApi {
 
     /*25Feb2026 => validate mobile*/
    // public static final String GET_SERIAL_VALIDATE = BASE_URL+"getserialmodel_V3.php?serial_no=";
-    public static final String GET_SERIAL_VALIDATE = BASE_URL+"getserialmodel_V4.php?serial_no=";
+
+    public static  final String GET_SERIAL_VALIDATE = "getserialmodel_V4.php?";
+
     public static final String SEND_OTP = BASE_URL+"send_otp_for_prod.php?job_no=";
     public static final String GET_LATEST_APP_VERSION = BASE_URL+"getApp_Version.php";
 

@@ -3195,7 +3195,7 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
 
     private void validateFromServer(String serial) {
 
-        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest(Request.Method.GET, SharedPere.Companion.getBaseUrl() + WebApi.GET_SERIAL_VALIDATE + serial,
+        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest(Request.Method.GET, SharedPere.Companion.getBaseUrl() + WebApi.GET_SERIAL_VALIDATE + "serial_no=" + serial,
                 response -> {
                     parseResponse(response);
                 }, error -> {
@@ -3722,7 +3722,7 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
             i.putExtra("id", job_no);
             i.putExtra("serial_no", installationModel.getSerial_no());
             i.putExtra("job_type","Inall");
-            startActivity(i);
+            startActivityForResult(i, 207);
         }
 
         else if (view.getId() == R.id.save) {
@@ -5221,6 +5221,19 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
 
         if(requestCode== Constant.REFRESH_INSTALLATION){
             setResult(Constant.REFRESH_INSTALLATION, data);
+            finish();
+        }
+
+        if (requestCode == 207 && resultCode == RESULT_OK) {
+
+            Intent resultIntent = new Intent();
+
+            resultIntent.putExtra(
+                    "result_data",
+                    data.getStringExtra("result_data")
+            );
+
+            setResult(RESULT_OK, resultIntent);
             finish();
         }
 

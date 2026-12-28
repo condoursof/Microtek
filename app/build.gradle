@@ -36,8 +36,8 @@ android {
         targetSdkVersion 36
 
         versionCode 415  /* 401(30Nov2026)*/
-        versionName "15.6" /*Lithium -(15.4 Unit serial block )*/
-       // versionName "15.7" /*Play store WMS*/
+        versionName "15.7" /*Lithium -(15.4 Unit serial block )*/
+       // versionName "15.8" /*Play store WMS*/
 
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"

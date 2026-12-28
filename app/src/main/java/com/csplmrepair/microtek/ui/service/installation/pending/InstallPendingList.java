@@ -163,13 +163,17 @@ public class InstallPendingList extends BaseActivity<InsPendingListBinding, View
         pDialog.dismiss();
     }
 
+    private static final int REQUEST_CODE = 100;
+
     @Override
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
-        if(requestCode== Constant.REFRESH_INSTALLATION){
+        if(requestCode== Constant.REFRESH_INSTALLATION && resultCode == RESULT_OK){
             Toast.makeText(this, "data refresh", Toast.LENGTH_SHORT).show();
             dataSyncService.getMethod(SharedPere.Companion.getBaseUrl()+WebApi.GET_INSTALLATION_DATA+sharedPrefs.getEngId(), 4);
         }
+
+
     }
 
     @Override

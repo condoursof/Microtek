@@ -169,7 +169,7 @@ public class MyAlert extends DialogFragment implements View.OnClickListener {
 
     private void validateFromServer(String serial) {
 
-        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest (Request.Method.GET, SharedPere.Companion.getBaseUrl()+WebApi.GET_SERIAL_VALIDATE + serial,
+        JsonArrayRequest jsonArrayRequest = new JsonArrayRequest (Request.Method.GET, SharedPere.Companion.getBaseUrl()+WebApi.GET_SERIAL_VALIDATE + "serial_no=" + serial,
                 response -> {
                     changeVisibility ();
                     Log.d ("TAG", "onResponseValidateSerial: " + response);

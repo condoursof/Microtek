@@ -53,6 +53,7 @@ import com.csplmrepair.microtek.data.model.ServerDateAndTimeModel;
 import com.csplmrepair.microtek.data.model.TermConditionModel;
 import com.csplmrepair.microtek.data.model.AmcPaymentItem;
 import com.csplmrepair.microtek.data.model.WhatsAppNumberSaveResponse;
+import com.csplmrepair.microtek.ui.utils.WebApi;
 import com.google.gson.JsonElement;
 
 import java.util.List;
@@ -132,7 +133,10 @@ public interface ApiCall {
     @GET("getserialmodel_V3.php?")
     Call<List<SerialNoModelValidateModel>> getSerialNoModelValidation(@Query("serial_no") String serial_no);
 
-    @GET("getserialmodel_V4.php?")
+   /* @GET("getserialmodel_V4.php?")
+    Call<List<SerialNoModelValidateModel>> serialValidation(@Query("serial_no") String serial_no,@Query("job") String job, @Query("mobile") String mobile);*/
+
+    @GET(WebApi.GET_SERIAL_VALIDATE)
     Call<List<SerialNoModelValidateModel>> serialValidation(@Query("serial_no") String serial_no,@Query("job") String job, @Query("mobile") String mobile);
 
     @GET("getuser.php?")
