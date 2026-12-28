@@ -56,7 +56,7 @@ fun getToolbarHeading(screenName:String,jobNo:String):String{
 }
 
 fun isLithiumBuild(): Boolean {
-      return true
+      return false
 }
 fun isVRLABuild(): Boolean {
 
