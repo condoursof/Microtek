@@ -8588,8 +8588,8 @@ public class InstallCommissioningEdit extends BaseActivity<InstallCommissioningP
                 binding.productDetails.btnAddProduct.setVisibility(GONE);
                 addNewProduct();
 
-                viewModel.productAttribute("14","M1808");
-              //  viewModel.productAttribute(installationModel.getProduct_id(),installationModel.getModel_id());
+
+                viewModel.productAttribute(installationModel.getProduct_id(),installationModel.getModel_id());
 
             }
         }

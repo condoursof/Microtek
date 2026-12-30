@@ -97,6 +97,7 @@ import java.util.TimerTask;
 
 
 
+
 public class MainActivity extends BaseActivity<ActivityMainBinding, MainAcViewModel> implements GPSTracker.GPSTrackerListener, CheckLatestVersionService.VersionUpdateListener,
         NavigationView.OnNavigationItemSelectedListener {
 

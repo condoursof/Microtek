@@ -1093,6 +1093,43 @@
                     android:textSize="13sp" />
             </LinearLayout>
 
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:orientation="horizontal"
+                >
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="0.3"
+                    android:textColor="@color/partTitle"
+                    android:fontFamily="@font/lato_bold"
+                    android:textSize="13sp"
+                    android:layout_gravity="center"
+                    android:text="@string/model_type"
+                    />
+
+                <TextView
+                    android:id="@+id/jobTypeTv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:maxHeight="40dp"
+                    android:maxLines="3"
+                    android:layout_weight="0.7"
+                    android:textColor="@color/textpart"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center_vertical"
+                    android:background="@color/white"
+                    android:text="Installation"
+                    android:padding="8dp"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
             <TextView
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"

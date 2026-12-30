@@ -540,6 +540,7 @@
     <string name="search_by_name_part_code_serial">Search by name/part-code/serial</string>
     <string name="attach_serial">attach serial</string>
     <string name="attach_serial_cap">Attach Serial</string>
+    <string name="model_type">Model Type:</string>
 
     <string-array name="sold">
         <item>Please Select</item>

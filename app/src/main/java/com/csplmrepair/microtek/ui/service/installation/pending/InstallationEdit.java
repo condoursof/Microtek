@@ -6178,11 +6178,10 @@ public class InstallationEdit extends BaseActivity<InstallationPendingBinding, I
                 JSONObject obj = (JSONObject) arr.get(i);
                 System.out.println(obj.get("id"));
                 System.out.println(obj.get("status"));
-                if (obj.get("status").toString().equalsIgnoreCase("yes")) {
-                }
+                if (obj.get("status").toString().equalsIgnoreCase("yes")) {}
             }
         } catch (JSONException e) {
-            e.printStackTrace();
+
             Toast.makeText(getApplicationContext(), "Response Json Error" + e.getMessage(), Toast.LENGTH_SHORT).show();
         }
     }
